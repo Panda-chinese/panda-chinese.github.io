@@ -368,10 +368,15 @@ td.favc{width:34px;padding:2px}
 .fav-open .fl{font-family:var(--hz),var(--ui);font-size:17px}
 .fav-open:hover .fl{color:var(--jade)}
 .fav-open .fs{font-size:13px;color:var(--muted)}
+.fav-w .fav-open{flex-direction:row;align-items:baseline;gap:12px;flex-wrap:wrap}.fav-w .fl{font-size:22px}.fav-w .fp{color:var(--ink)}
+.fav-empty{text-align:center;padding:24px 8px}.fav-empty .fav-panda{width:96px;height:96px}
 .icon-btn.sm{width:30px;height:30px;font-size:13px}
 .setaudio{margin:6px 0 10px}
 .modal-box.help-box{text-align:left;max-width:640px}
 .help-box h2{font-size:17px;margin:18px 0 6px}
+.ab-thanks{display:flex;gap:14px;align-items:center;margin:16px 0 4px;padding:14px 16px;border:2px solid var(--red);border-radius:12px;background:color-mix(in srgb,var(--red) 8%,transparent)}
+.ab-thanks .ab-hz{flex:none;font:700 26px/1 "Noto Serif SC",serif;color:var(--red);writing-mode:vertical-rl;letter-spacing:4px}
+.ab-thanks b{font-size:17px}.ab-thanks p{margin:4px 0 0}
 .help-box p{font-size:15px;margin:0 0 8px}
 .bk-ta{width:100%;font-family:ui-monospace,monospace;font-size:12px;margin:6px 0}
 @keyframes pd-jump{0%{transform:translateY(0)}30%{transform:translateY(-16%)}55%{transform:translateY(0)}72%{transform:translateY(-5%)}100%{transform:translateY(0)}}
@@ -696,6 +701,17 @@ button.gm-card:hover{border-color:var(--jade)}
 .zi-practise{margin:12px 0 4px;border:1.5px solid var(--line-2);border-radius:var(--r);padding:10px 12px}
 .zi-modes{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 4px}
 .zi-uh{font-size:15px;margin:14px 0 6px}
+.u-fold{border-bottom:1px solid var(--line)}.u-fold>summary{display:flex;align-items:center;gap:10px;padding:14px 2px;cursor:pointer;font-weight:700;font-size:16px;list-style:none}.u-fold>summary::-webkit-details-marker{display:none}.u-fold>summary::after{content:'▸';margin-left:auto;color:var(--muted);transition:transform .2s}.u-fold[open]>summary::after{transform:rotate(90deg)}.u-fold>.cat:first-of-type,.u-fold>summary+.cat{margin-top:4px}.u-fold>.cat:last-child{margin-bottom:14px}
+.gs-h{margin:20px 0 6px;font-size:26px;line-height:1.2}.gs-pt{padding:16px 0;border-bottom:1px solid var(--line)}.gs-pt h3{margin:0 0 6px;font-size:21px;font-weight:800;line-height:1.25}.gs-pt>p{margin:0 0 8px}.gs-pt .exs{margin:0}.gs-links{display:flex;flex-wrap:wrap;gap:4px 18px;margin:8px 0 0}
+.gs-watch{margin:18px 0 6px;padding:14px 16px;border:2px solid var(--red);border-radius:12px}.gs-watch h3{margin:0 0 8px;color:var(--red);font-size:21px;font-weight:800}.gs-w{display:flex;flex-wrap:wrap;gap:2px 16px;align-items:baseline;padding:6px 0;border-top:1px solid var(--line)}.gs-w:first-of-type{border-top:0}.gs-no,.gs-yes{font-family:var(--hz),var(--ui);font-size:17px}.gs-no{color:var(--red);text-decoration:line-through;text-decoration-thickness:1px}.gs-yes{color:var(--jade)}.gs-w .small{flex-basis:100%}
+.tl{position:relative}.tl-new{position:absolute;top:-6px;left:-6px;z-index:2;background:var(--red);color:var(--onred);font:700 10px/1 var(--ui);letter-spacing:.5px;text-transform:uppercase;padding:4px 6px;border-radius:999px;pointer-events:none}
+.res-side{margin-top:26px;border-top:2px solid var(--rule);padding-top:12px}.res-chart{display:flex;align-items:flex-end;gap:4px;height:64px;margin:8px 0 6px}.res-b{flex:1;max-width:22px;border-radius:3px 3px 0 0;background:var(--line-2)}.res-b.hi{background:var(--jade)}.res-b.mid{background:var(--muted)}.res-b.lo{background:var(--red)}
+.res-list{list-style:none;margin:6px 0 0;padding:0}.res-list li{display:grid;grid-template-columns:5.5em 3.2em 1fr;gap:8px;align-items:baseline;padding:6px 0;border-top:1px solid var(--line)}.res-avg{margin:0}
+@media (max-width:1099px){.res-wrap.res-none .res-side{display:none}.res-side .res-list li:nth-child(n+4){display:none}.res-wrap.res-mock .res-side{display:none}}
+@media (min-width:1100px){.res-wrap{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:44px;align-items:start}.res-side{margin-top:6px;position:sticky;top:24px}.res-wrap.res-mock .res-main .mk-hist{display:none}}
+.poly{margin:6px 0 0;padding:6px 10px;border-left:3px solid var(--red);background:var(--paper2)}
+.zi-ud{border-bottom:1px solid var(--line)}.zi-ud>summary.zi-uh{display:flex;align-items:center;gap:10px;margin:0;padding:12px 2px;cursor:pointer;font-weight:700;list-style:none}
+.zi-ud>summary::-webkit-details-marker{display:none}.zi-ud>summary::after{content:'▸';margin-left:auto;color:var(--muted);transition:transform .2s}.zi-ud[open]>summary::after{transform:rotate(90deg)}.zi-ud>.zi-mine{padding:0 0 14px}
 .zi-mine{display:grid;grid-template-columns:repeat(auto-fill,minmax(46px,1fr));gap:6px}
 .zi-m{position:relative;height:50px;font-size:24px;border:1.5px solid var(--line-2);border-radius:var(--r);background:var(--surface);color:var(--ink);cursor:pointer}
 .zi-m::after{top:4px;left:4px;width:7px;height:7px}
@@ -962,6 +978,8 @@ body.sess .subtabs + main{padding-top:28px}
   .side{display:none}
   .only-m{display:grid}
   main{padding:16px 16px calc(var(--bot) + 28px)}
+  /* a page sliding in must never make the page wider: the bar at the bottom would drop off the screen for a moment */
+  .col{overflow-x:clip}
   .view-title{font-size:26px}
   .tabbar{display:flex;position:fixed;left:0;right:0;bottom:0;background:var(--paper);border-top:2px solid var(--rule);padding:6px 6px calc(8px + var(--safe-b));z-index:30}
   .tabbar .tab{flex:1;width:auto;height:54px;min-width:0}
@@ -1102,6 +1120,7 @@ body.lesson main.enter-l{animation:up .4s cubic-bezier(.2,.8,.2,1)}
 .ln-qt{font-size:22px;font-weight:700;margin:0;text-align:left;line-height:1.3;letter-spacing:-.2px}
 .ln-qt .big-in{font-size:44px;font-weight:700;vertical-align:-6px;margin:0 4px}
 .ln-qt.zh{font-family:var(--hz);font-size:48px;line-height:1.25;letter-spacing:0}
+.ln-qt .hz-run{font-family:var(--hz);font-size:1.4em;font-weight:600;letter-spacing:.02em;line-height:1.2}
 .ln-pd{width:76px;margin-top:6px}
 .ln-play{margin:4px 0 0}
 .ln-opts{display:flex;flex-direction:column;gap:12px;max-width:none;margin:0}
@@ -1367,7 +1386,7 @@ body.lesson main{bottom:var(--kb,0px)}
 /* the quiz on phones: no big empty gap between the question and the answers */
 @media (max-width:760px){
   .ln-qs{flex:1 1 auto;padding-right:0;min-height:0}
-  .ln-qs .ln-pd{position:static;width:min(124px,30vw);margin:auto;align-self:center}
+  .ln-qs .ln-pd{position:static;width:min(84px,22vw);margin:auto;align-self:center}
   .ln-qs:has(.bigz){padding-right:70px}
   .ln-qs:has(.bigz) .ln-pd{position:absolute;right:0;top:14px;width:58px;margin:0}
   .ln-qs .bigz{align-self:center;margin:auto 0;font-size:min(150px,38vw)}
@@ -1880,7 +1899,7 @@ main.enter.from-l{animation:slideL .26s cubic-bezier(.2,.7,.2,1)}
     <header class="mtop" id="mtop"></header>
     <nav class="subtabs" id="subtabs" aria-label="Pages" hidden></nav>
     <main id="main"></main>
-    <footer><span id="voice-note"></span><span id="sy-foot">Progress is saved in this browser only.</span><button type="button" class="link" data-report>Found a mistake?</button><button type="button" class="link" data-notes>v1.1.0 beta</button><button type="button" class="link" data-about>About</button></footer>
+    <footer><span id="voice-note"></span><span id="sy-foot">Progress is saved in this browser only.</span><button type="button" class="link" data-report>Found a mistake?</button><button type="button" class="link" data-notes>v1.2.0 beta</button><button type="button" class="link" data-about>About</button></footer>
   </div>
 </div>
 <nav class="tabbar" id="tabbar" aria-label="Sections"></nav>
@@ -3787,6 +3806,148 @@ const P9_ALL = {
 const MK_P1 = [...P1_ORIG, ...P1_NEW], MK_P2 = [...P2_ORIG, ...P2_NEW], MK_P3 = [...P3_ORIG, ...P3_NEW], MK_P4 = P4,
   MK_P5 = [...P5_ORIG, ...P5_NEW], MK_P6 = P6, MK_P7 = [...P7_ORIG, ...P7_NEW], MK_P8 = P8, MK_P9 = P9_ALL;
 
+/* ----- 1.2.0: grammar on one page (Grammar → Summary, the link under each unit in Learn, and print).
+   One short line and one or two examples for each rule; "Watch out" lists the usual mistakes.
+   lv: the Learn level that teaches it, g: the grammar drill (names and numbers are looked up when shown). ----- */
+const GSUM = {
+  0: {
+    points: [
+      { t: 'Tones and the neutral tone', x: 'Every syllable has a tone, and a different tone makes a different word. A few syllables are short and light: the neutral tone, with no mark.', ex: [['马', 'mǎ', 'horse (3rd tone)'], ['妈妈', 'māma', 'mum (the second syllable is neutral)']], lv: 'u0-1' },
+      { t: 'Where the tone mark goes', x: 'On a or e if there is one; in ou on the o; otherwise on the last vowel. Can’t type marks? Write numbers: ma1 = mā.', ex: [['好', 'hǎo', 'on the a'], ['写', 'xiě', 'on the e']], lv: 'u0-1' },
+      { t: 'New sounds: zh ch sh r · j q x · z c s', x: 'zh ch sh r: the tongue curls back. j q x: the tongue lies flat, lips in a smile. z c s: like “dz”, “ts” and “s”.', ex: [['知', 'zhī', 'tongue curled back'], ['七', 'qī', 'tongue flat']], lv: 'u0-2' },
+      { t: 'Spelling: y, w and ü', x: 'With no initial, i is written yi, u is wu and ü is yu. After j, q, x and y, ü loses its dots; after n and l they stay.', ex: [['一', 'yī', 'one'], ['绿', 'lǜ', 'green: the dots stay after l']], lv: 'u0-2' },
+      { t: 'Two 3rd tones in a row', x: 'The first one is said as a 2nd tone, but the book still writes a 3rd tone.', ex: [['你好', 'nǐ hǎo', 'said “ní hǎo”']], lv: 'u0-3' },
+      { t: '不: bù or bú', x: '不 is bù, but before a 4th tone it is bú. The book writes it as it is said.', ex: [['不是', 'bú shì', 'is not'], ['不好', 'bù hǎo', 'not good']], lv: 'u0-3', g: 'g-bu' },
+      { t: 'Numbers', x: 'Bigger numbers are built from the small ones: 十一 is 10 + 1, 二十 is 2 × 10.', ex: [['十一', 'shíyī', '11'], ['二十五', 'èrshíwǔ', '25']], lv: 'u0-4' },
+      { t: 'Phone numbers', x: 'Phone numbers are read digit by digit.', ex: [['五六四二', 'wǔ liù sì èr', '5642']], lv: 'u0-4' },
+      { t: 'Stroke order', x: 'Top to bottom, left to right. Horizontal before vertical, left-falling before right-falling. Outside first, close the box last. Middle before the sides.', ex: [['三', 'sān', 'top to bottom'], ['十', 'shí', 'horizontal first']], lv: 'u0-5' },
+      { t: 'Characters made of characters', x: 'Many characters are built from smaller ones: one part may give the meaning, another the sound.', ex: [['明', 'míng', '日 sun + 月 moon = bright'], ['林', 'lín', '木 tree + 木 tree = woods']], lv: 'u0-6' }
+    ],
+    watch: [
+      ['haǒ', 'hǎo', 'The tone mark goes on a or e first.'],
+      ['ní hǎo (written)', 'nǐ hǎo', 'Said ní hǎo, but written with two 3rd tones.'],
+      ['bù shì', 'bú shì', '不 is bú before a 4th tone.'],
+      ['jü · qü · xü', 'ju · qu · xu', 'After j, q, x and y, ü is written u.'],
+      ['nu (for 女)', 'nǚ', 'After n and l the dots of ü stay.']
+    ]
+  },
+  1: {
+    points: [
+      { t: 'Subject + verb + object', x: 'Like English. The verb never changes: 是 is “am / is / are” for everyone.', ex: [['我是老师。', 'Wǒ shì lǎoshī.', 'I am a teacher.'], ['他是老师。', 'Tā shì lǎoshī.', 'He is a teacher.']], lv: 'u1-2', g: 'g-svo' },
+      { t: '不 before the verb', x: '不 goes right before the verb. Before a 4th tone it is read bú.', ex: [['我不是中国人。', 'Wǒ bú shì Zhōngguórén.', 'I am not Chinese.'], ['她不说中文。', 'Tā bù shuō Zhōngwén.', 'She doesn’t speak Chinese.']], lv: 'u1-2', g: 'g-bu' },
+      { t: 'Questions with 吗', x: 'Add 吗 to the end of a statement to make a yes/no question. The word order stays the same.', ex: [['你是中国人吗？', 'Nǐ shì Zhōngguórén ma?', 'Are you Chinese?']], lv: 'u1-3', g: 'g-q' },
+      { t: 'Question words stay in place', x: 'Put the question word exactly where the answer will go.', ex: [['你叫什么名字？', 'Nǐ jiào shénme míngzi?', 'What’s your name?'], ['你是哪国人？', 'Nǐ shì nǎ guó rén?', 'What’s your nationality?']], lv: 'u1-4', g: 'g-q' },
+      { t: '…呢？ And you?', x: '呢 after a word asks the same question back.', ex: [['我是中国人。你呢？', 'Wǒ shì Zhōngguórén. Nǐ ne?', 'I’m Chinese. And you?']], lv: 'u1-4', g: 'g-q' },
+      { t: 'Adverbs before the verb: 也, 都, 只', x: 'Adverbs always stand before the verb, never after it.', ex: [['他也是美国人。', 'Tā yě shì Měiguórén.', 'He is American too.'], ['他只说中文。', 'Tā zhǐ shuō Zhōngwén.', 'He only speaks Chinese.']], lv: 'u1-6', g: 'g-adv' },
+      { t: '也 → 都 → 不', x: 'When adverbs meet, the order is 也, 都, 不. 都不 means “none”, 不都 means “not all”.', ex: [['我们都不是中国人。', 'Wǒmen dōu bú shì Zhōngguórén.', 'None of us is Chinese.']], lv: 'u1-6', g: 'g-adv' },
+      { t: 'X不X questions', x: 'Verb + 不 + verb asks yes or no. It never takes 吗.', ex: [['你是不是中国人？', 'Nǐ shì bu shì Zhōngguórén?', 'Are you Chinese?']], lv: 'u1-9', g: 'g-q' },
+      { t: '还是: A or B?', x: 'In a question “A or B?”, “or” is 还是. No 吗.', ex: [['你说英语还是法语？', 'Nǐ shuō Yīngyǔ háishi Fǎyǔ?', 'Do you speak English or French?']], lv: 'u1-9', g: 'g-q' },
+      { t: 'Names and 您贵姓', x: 'The surname comes first. Ask politely with 您贵姓; answer with 我姓…, never with 贵.', ex: [['您贵姓？', 'Nín guìxìng?', 'What is your surname? (polite)'], ['我姓张，叫张林。', 'Wǒ xìng Zhāng, jiào Zhāng Lín.', 'My surname is Zhang, my name is Zhang Lin.']], lv: 'u1-7', g: 'g-names' }
+    ],
+    watch: [
+      ['我是不中国人。', '我不是中国人。', '不 goes before the verb.'],
+      ['他是也美国人。', '他也是美国人。', '也, 都 and 只 go before the verb.'],
+      ['你是不是中国人吗？', '你是不是中国人？', 'X不X never takes 吗.'],
+      ['你是什么名字？', '你叫什么名字？', 'Ask a name with 叫.'],
+      ['我贵姓张。', '我姓张。', '贵 is only for the other person.'],
+      ['我们不都是中国人。 (for “none of us”)', '我们都不是中国人。', '都不 = none; 不都 = not all.']
+    ]
+  },
+  2: {
+    points: [
+      { t: '在 + place + verb', x: '在 + place stands before the verb, never after it.', ex: [['我在英国学习。', 'Wǒ zài Yīngguó xuéxí.', 'I study in the UK.'], ['你在哪儿工作？', 'Nǐ zài nǎr gōngzuò?', 'Where do you work?']], lv: 'u2-1', g: 'g-zai' },
+      { t: 'Places: big to small', x: 'Addresses and places go from the biggest to the smallest, the opposite of English.', ex: [['英国东方学院中文系', 'Yīngguó Dōngfāng Xuéyuàn Zhōngwénxì', 'Chinese Department, Eastern College, UK']], lv: 'u2-8', g: 'g-zai' },
+      { t: 'Subject + 很 + adjective', x: 'Adjectives need no 是. In a plain statement put 很 before the adjective; here 很 hardly means “very”.', ex: [['我很高兴。', 'Wǒ hěn gāoxìng.', 'I’m glad.'], ['东方学院很大，也很漂亮。', 'Dōngfāng Xuéyuàn hěn dà, yě hěn piàoliang.', 'Eastern College is big and beautiful.']], lv: 'u2-9', g: 'g-adj' },
+      { t: 'Possession with 的', x: '的 links the owner and what is owned: 我的 = my, mine.', ex: [['你的中文很好。', 'Nǐ de Zhōngwén hěn hǎo.', 'Your Chinese is good.'], ['这是我的女朋友。', 'Zhè shì wǒ de nǚpéngyou.', 'This is my girlfriend.']], lv: 'u2-3', g: 'g-de' },
+      { t: '给 + person + verb', x: '给 (to, for) brings in the person who gets the action. It goes before the verb.', ex: [['你可以给我打电话。', 'Nǐ kěyǐ gěi wǒ dǎ diànhuà.', 'You can call me.']], lv: 'u2-4', g: 'g-gei' },
+      { t: '可以: may, can', x: '可以 goes before the verb. The X不X form is 可（以）不可以.', ex: [['我可以给你发电子邮件吗？', 'Wǒ kěyǐ gěi nǐ fā diànzǐ yóujiàn ma?', 'May I email you?']], lv: 'u2-5', g: 'g-qing' },
+      { t: '请 comes first', x: '请 (please) always stands first, before the verb.', ex: [['请进！请坐！请喝茶！', 'Qǐng jìn! Qǐng zuò! Qǐng hē chá!', 'Come in! Sit down! Have some tea!']], lv: 'u2-6', g: 'g-qing' },
+      { t: '这 and 那', x: '这 is “this”, 那 is “that”.', ex: [['这是我的中国朋友。', 'Zhè shì wǒ de Zhōngguó péngyou.', 'This is my Chinese friend.']], lv: 'u2-7' },
+      { t: '喜欢 + noun or verb', x: '喜欢 can take a thing or an activity.', ex: [['我很喜欢东方学院。', 'Wǒ hěn xǐhuan Dōngfāng Xuéyuàn.', 'I like Eastern College very much.'], ['我喜欢学习中文。', 'Wǒ xǐhuan xuéxí Zhōngwén.', 'I like studying Chinese.']], lv: 'u2-10' },
+      { t: '真 and leaving out the subject', x: '真 (really) adds feeling. In speech the subject is often left out when it is clear.', ex: [['你的中文真好！', 'Nǐ de Zhōngwén zhēn hǎo!', 'Your Chinese is really good!'], ['很好。很大，也很漂亮。', 'Hěn hǎo. Hěn dà, yě hěn piàoliang.', 'Very good. Big, and beautiful too.']], g: 'g-omit' }
+    ],
+    watch: [
+      ['我学习在东方学院。', '我在东方学院学习。', '在 + place goes before the verb.'],
+      ['东方学院是很大。', '东方学院很大。', 'No 是 before an adjective.'],
+      ['我们的大学大。 (just “is big”)', '我们的大学很大。', 'Without 很 it sounds like a comparison.'],
+      ['我可以打电话你吗？', '我可以给你打电话吗？', '给 + person goes before the verb.'],
+      ['进请！', '请进！', '请 comes first.']
+    ]
+  },
+  4: {
+    points: [
+      { t: 'Measure words: 本, 张, 支', x: 'Books take 本, flat things like maps take 张, pens take 支; many other things take 个.', ex: [['一本书', 'yì běn shū', 'a book'], ['一张地图', 'yì zhāng dìtú', 'a map'], ['一支笔', 'yì zhī bǐ', 'a pen']], lv: 'u4-5', g: 'g-mw2' },
+      { t: '这 / 那 / 哪 + number + measure word + noun', x: 'With 一 the number is usually left out: 这本书. The noun can go too when it is clear.', ex: [['这两本书', 'zhè liǎng běn shū', 'these two books'], ['你喜欢哪本？', 'Nǐ xǐhuan nǎ běn?', 'Which one do you like?']], lv: 'u4-6', g: 'g-mw2' },
+      { t: '…的 without a noun', x: 'When it is clear what you mean, the noun after 的 can go: 英文的 = the English one, 谁的 = whose.', ex: [['这张地图是英文的。', 'Zhè zhāng dìtú shì Yīngwén de.', 'This map is in English.'], ['这本书是谁的？', 'Zhè běn shū shì shéi de?', 'Whose book is this?']], lv: 'u4-7', g: 'g-de2' },
+      { t: 'Verb + 一下; 行吗？', x: 'Verb + 一下 is doing something once, quickly, and sounds softer. 行吗？ asks for permission; the answer can be just 行.', ex: [['我看一下，行吗？', 'Wǒ kàn yíxià, xíng ma?', 'May I have a look?'], ['行。', 'Xíng.', 'OK.']], lv: 'u4-2', g: 'g-yixia' },
+      { t: '干什么 and 去…玩儿', x: '干什么 asks “what for”. 去 + place + 玩儿 is going somewhere for fun.', ex: [['你要中国地图干什么？', 'Nǐ yào Zhōngguó dìtú gàn shénme?', 'What do you want a map of China for?'], ['我想去中国玩儿。', 'Wǒ xiǎng qù Zhōngguó wánr.', 'I want to go to China for a holiday.']], lv: 'u4-3' },
+      { t: '比较 and 有意思', x: '比较 (rather) goes before an adjective, like 很. 有意思 means “interesting”.', ex: [['龙山比较小。', 'Lóngshān bǐjiào xiǎo.', 'Dragon Hill is rather small.'], ['这本书很有意思。', 'Zhè běn shū hěn yǒu yìsi.', 'This book is very interesting.']], lv: 'u4-4' },
+      { t: '能不能…？ for permission', x: '能 asks for permission like 可以. The usual “yes” is 可以.', ex: [['我能不能用一下你的词典？', 'Wǒ néng bu néng yòng yíxià nǐ de cídiǎn?', 'May I use your dictionary for a moment?'], ['当然可以。', 'Dāngrán kěyǐ.', 'Of course.']], lv: 'u4-8', g: 'g-neng' },
+      { t: '吧 for a guess', x: '吧 at the end shows you are guessing, not sure.', ex: [['这大概是老师的书吧。', 'Zhè dàgài shì lǎoshī de shū ba.', 'This is probably the teacher’s book.']], lv: 'u4-7', g: 'g-neng' },
+      { t: 'The basic patterns again', x: 'No 是 before an adjective, and the “not” of 有 is 没有.', ex: [['这本词典很有用。', 'Zhè běn cídiǎn hěn yǒuyòng.', 'This dictionary is very useful.'], ['那儿没有龙。', 'Nàr méiyǒu lóng.', 'There are no dragons there.']], g: 'g-pat' }
+    ],
+    watch: [
+      ['这书', '这本书', 'After 这 / 那 / 哪 comes a measure word.'],
+      ['两词典', '两本词典', 'Number + measure word + noun.'],
+      ['这个地图', '这张地图', 'Maps and paper take 张.'],
+      ['这张地图是英文。', '这张地图是英文的。', '“The English one” needs 的.'],
+      ['那儿不有龙。', '那儿没有龙。', 'The “not” of 有 is 没有.'],
+      ['这本词典是很有用。', '这本词典很有用。', 'No 是 before an adjective.']
+    ]
+  },
+  5: {
+    points: [
+      { t: '会 or 能', x: '会 is for a skill you have learned. 能 is for being able to, or being allowed to.', ex: [['我会说一点儿中文。', 'Wǒ huì shuō yìdiǎnr Zhōngwén.', 'I can speak a little Chinese.'], ['你能不能吃辣的？', 'Nǐ néng bu néng chī là de?', 'Can you eat spicy food?']], lv: 'u5-1', g: 'g-hui' },
+      { t: 'Buying: number + measure word + noun', x: 'Pairs take 双, clothes like T-shirts take 件.', ex: [['我想买一双袜子。', 'Wǒ xiǎng mǎi yì shuāng wàzi.', 'I want to buy a pair of socks.'], ['一件T恤', 'yí jiàn T-xù', 'a T-shirt']], lv: 'u5-2' },
+      { t: 'Prices: 多少钱 and 块', x: 'Ask with 多少钱. The answer needs no verb: thing + number + 块. In writing 块 is 元.', ex: [['这两双袜子多少钱？', 'Zhè liǎng shuāng wàzi duōshao qián?', 'How much are these two pairs of socks?'], ['这本书二十块。', 'Zhè běn shū èrshí kuài.', 'This book is 20 kuai.']], lv: 'u5-3', g: 'g-tai' },
+      { t: '太…了 and 不太…', x: '太 + adjective + 了 is “too …!”. 不太 + adjective is “not very”.', ex: [['太贵了！', 'Tài guì le!', 'Too expensive!'], ['这件不太大。', 'Zhè jiàn bú tài dà.', 'This one isn’t too big.']], lv: 'u5-4', g: 'g-tai' },
+      { t: 'Adjective + (一)点儿', x: 'Adjective + 点儿 asks for “a bit more …”.', ex: [['能不能便宜点儿？', 'Néng bu néng piányi diǎnr?', 'Could it be a bit cheaper?']], lv: 'u5-4', g: 'g-tai' },
+      { t: 'Having a try: 试一试, 试一下', x: 'A doubled verb (A一A, or ABAB for two syllables) or verb + 一下 is a short try, and sounds softer.', ex: [['您试一试这件T恤吧。', 'Nín shì yi shì zhè jiàn T-xù ba.', 'Try this T-shirt on.'], ['我能试一下吗？', 'Wǒ néng shì yíxià ma?', 'May I try it?']], lv: 'u5-5', g: 'g-redup' },
+      { t: '吧: a guess or a suggestion', x: '吧 asks to confirm what you think, or makes a suggestion.', ex: [['手机付钱，可以吧？', 'Shǒujī fù qián, kěyǐ ba?', 'I can pay by phone, can’t I?'], ['来一个红烧牛肉吧。', 'Lái yí gè hóngshāo niúròu ba.', 'Let’s have a braised beef.']], lv: 'u5-5', g: 'g-ba' },
+      { t: 'Ordering: 来一…', x: 'In a restaurant, order with 来 + number + measure word + dish.', ex: [['来一碗米饭。', 'Lái yì wǎn mǐfàn.', 'A bowl of rice, please.'], ['来一盘水饺。', 'Lái yì pán shuǐjiǎo.', 'A plate of dumplings, please.']], lv: 'u5-6' },
+      { t: '最 and describing words with 的', x: '最 is “the most”. Describing words stand before the noun; longer ones, or ones with an adverb, take 的.', ex: [['我最喜欢吃辣的。', 'Wǒ zuì xǐhuan chī là de.', 'I like spicy food best.'], ['这是一本非常有意思的书。', 'Zhè shì yì běn fēicháng yǒu yìsi de shū.', 'This is a very interesting book.']], lv: 'u5-7', g: 'g-attr' },
+      { t: '和, 也 and 还', x: '和 joins nouns only. 也 joins two similar things; 还 adds something more.', ex: [['我想买一件T恤，还想买两双袜子。', 'Wǒ xiǎng mǎi yí jiàn T-xù, hái xiǎng mǎi liǎng shuāng wàzi.', 'I want to buy a T-shirt, and two pairs of socks as well.']], lv: 'u5-10', g: 'g-hehai' },
+      { t: 'Paying: 一共, 现金还是刷卡', x: '一共 is “altogether”. You may be asked: cash or card?', ex: [['一共多少钱？', 'Yígòng duōshao qián?', 'How much is it altogether?'], ['现金还是刷卡？', 'Xiànjīn háishi shuākǎ?', 'Cash or card?']], lv: 'u5-9' }
+    ],
+    watch: [
+      ['我能说中文。 (a skill you learned)', '我会说中文。', 'A learned skill takes 会.'],
+      ['这双袜子很便宜和很漂亮。', '这双袜子很便宜，也很漂亮。', '和 joins nouns, not sentences.'],
+      ['这本书是二十块。', '这本书二十块。', 'No verb with a price.'],
+      ['认识一认识', '认识认识', 'Two-syllable verbs double as ABAB.'],
+      ['很大公司', '很大的公司', 'An adjective with an adverb needs 的.'],
+      ['最好吃菜', '最好吃的菜', 'A longer describing word needs 的.']
+    ]
+  },
+  3: {
+    points: [
+      { t: 'Where are you from? 什么地方人', x: 'Ask where in a country someone is from with 什么地方人. Answer with the place + 人.', ex: [['你是什么地方人？', 'Nǐ shì shénme dìfang rén?', 'Where are you from?'], ['我是广东人。', 'Wǒ shì Guǎngdōng rén.', 'I’m from Guangdong.']], lv: 'u3-1' },
+      { t: '有: to have, there is', x: '有 means “to have”. After a place or a group it means “there is / there are”.', ex: [['我有两个孩子。', 'Wǒ yǒu liǎng gè háizi.', 'I have two children.'], ['我们学校有很多学生。', 'Wǒmen xuéxiào yǒu hěn duō xuésheng.', 'There are many students at our school.']], lv: 'u3-3', g: 'g-you' },
+      { t: '没有 and 有没有', x: 'The “not” of 有 is always 没有. Ask with 有…吗？ or 有没有…？', ex: [['我没有孩子。', 'Wǒ méiyǒu háizi.', 'I don’t have children.'], ['你有没有中国朋友？', 'Nǐ yǒu méiyǒu Zhōngguó péngyou?', 'Do you have Chinese friends?']], lv: 'u3-11', g: 'g-you' },
+      { t: 'Number + measure word + noun', x: 'A measure word always stands between a number and a noun. 个 is the most common; family members take 口, animals take 只 (zhī).', ex: [['三个朋友', 'sān gè péngyou', 'three friends'], ['我家有五口人。', 'Wǒ jiā yǒu wǔ kǒu rén.', 'There are five people in my family.']], lv: 'u3-4', g: 'g-mw' },
+      { t: '两, not 二', x: 'Before a measure word (and before 岁), “two” is 两. Inside numbers it stays 二: 十二, 二十.', ex: [['两个人', 'liǎng gè rén', 'two people'], ['女儿两岁。', 'Nǚ’ér liǎng suì.', 'My daughter is two.']], lv: 'u3-4', g: 'g-mw' },
+      { t: '几 or 多少', x: '几 asks about a small number and needs a measure word. 多少 works for any number; the measure word is often left out.', ex: [['你有几个孩子？', 'Nǐ yǒu jǐ gè háizi?', 'How many children do you have?'], ['你们学校有多少学生？', 'Nǐmen xuéxiào yǒu duōshao xuésheng?', 'How many students are there at your school?']], lv: 'u3-17', g: 'g-jiduo' },
+      { t: 'Age: 多大 and 岁', x: 'Ask with 多大. The answer is number + 岁, with no verb.', ex: [['你多大？', 'Nǐ duō dà?', 'How old are you?'], ['我二十岁。', 'Wǒ èrshí suì.', 'I’m twenty.']], lv: 'u3-6', g: 'g-jiduo' },
+      { t: 'Big numbers: 百, 千, 万', x: 'Numbers are built from the digits and 十, 百, 千, 万. A gap inside a number is read 零.', ex: [['一百零六', 'yìbǎi líng liù', '106'], ['一万', 'yíwàn', '10,000']], lv: 'u3-10', g: 'g-num' },
+      { t: 'Very: 很, 非常, 真 … 啊', x: '很, 非常 or 真 goes before an adjective; 啊 at the end makes it sound warmer.', ex: [['他们非常可爱。', 'Tāmen fēicháng kě’ài.', 'They are very cute.'], ['你真幸福啊！', 'Nǐ zhēn xìngfú a!', 'You are so lucky!']], lv: 'u3-7' },
+      { t: 'With or without 的', x: 'For family, close friends and groups you belong to, 的 is usually left out. For things, keep it.', ex: [['我妈妈', 'wǒ māma', 'my mum'], ['我们学校', 'wǒmen xuéxiào', 'our school'], ['我的名字', 'wǒ de míngzi', 'my name']], lv: 'u3-18', g: 'g-pron' },
+      { t: '想 + verb; 去 / 来 + place + verb', x: '想 + verb means “want to”. To say why you go somewhere, first the place, then what you do there.', ex: [['我想去中国工作。', 'Wǒ xiǎng qù Zhōngguó gōngzuò.', 'I want to go to China to work.']], lv: 'u3-12', g: 'g-series' },
+      { t: '让: have someone do something', x: '让 + person + verb: the person after 让 does the next action.', ex: [['老板让我去中国工作。', 'Lǎobǎn ràng wǒ qù Zhōngguó gōngzuò.', 'The boss is sending me to work in China.']], lv: 'u3-13', g: 'g-series' },
+      { t: '为什么 … ? 因为 …', x: 'Ask “why” with 为什么 before the verb; answer with 因为.', ex: [['你为什么想学习中文？', 'Nǐ wèi shénme xiǎng xuéxí Zhōngwén?', 'Why do you want to study Chinese?'], ['因为我想去中国工作。', 'Yīnwèi wǒ xiǎng qù Zhōngguó gōngzuò.', 'Because I want to work in China.']], lv: 'u3-13' },
+      { t: '还是 or 或者', x: 'In a question “A or B?” use 还是; in a statement use 或者.', ex: [['你是老师还是学生？', 'Nǐ shì lǎoshī háishi xuésheng?', 'Are you a teacher or a student?'], ['加拿大人说英语或者法语。', 'Jiānádàrén shuō Yīngyǔ huòzhě Fǎyǔ.', 'Canadians speak English or French.']], lv: 'u3-19' }
+    ],
+    watch: [
+      ['我不有孩子。', '我没有孩子。', 'The “not” of 有 is 没有.'],
+      ['二个孩子', '两个孩子', '两 before a measure word.'],
+      ['你家有几人？', '你家有几口人？', '几 always needs a measure word.'],
+      ['我是二十岁。', '我二十岁。', 'No verb with an age.'],
+      ['有多人学习中文。', '有很多人学习中文。', '多 does not stand alone before a noun: 很多.'],
+      ['十千', '一万', '10,000 has its own word.'],
+      ['一个 yī gè', '一个 yí gè', '一 is yí before a 4th tone and yì before the other tones; yī only on its own or at the end.'],
+      ['一只狗 yì zhǐ gǒu', '一只狗 yì zhī gǒu', 'As a measure word 只 is zhī; zhǐ means “only”.']
+    ]
+  }
+};
+
 </script>
 <script>
 (() => {
@@ -3946,7 +4107,7 @@ const zhVoices = () => voices.filter(v => /^(zh|cmn)/i.test(v.lang) || /chinese|
 const vScore = v => (/zh[-_]?CN|cmn/i.test(v.lang) ? 4 : 0) + (/natural|neural|online|enhanced|premium/i.test(v.name) ? 3 : 0) + (/google/i.test(v.name) ? 2 : 0) - (/HK|TW|yue|cantonese/i.test(v.lang + ' ' + v.name) ? 6 : 0);
 const zhVoice = () => { const all = zhVoices(), p = voicePref(), pick = p ? all.find(v => v.name === p) : null; return pick || all.slice().sort((x, y) => vScore(y) - vScore(x))[0]; };
 function voiceNote() {
-  if (recOn()) return 'Audio: a natural recorded Chinese voice (made with Microsoft Azure text-to-speech). You can switch to your device’s voice in Settings.';
+  if (recOn()) return 'Audio: a natural recorded Chinese voice (made with Microsoft Azure text-to-speech). Some single words are recorded by Zhang Xinyue. You can switch to your device’s voice in Settings.';
   if (!hasSpeech) return 'Audio: this browser has no speech synthesis, so listening exercises won’t play.';
   const v = zhVoice();
   return v ? `Audio: using the Chinese voice “${v.name}”.` : 'Audio: no Chinese voice found yet. If nothing plays, add a Chinese (Mandarin) voice in your system’s speech settings or try Chrome or Edge.';
@@ -3969,7 +4130,7 @@ document.addEventListener('pointerdown', () => { if (recOn()) recCtx(); }, true)
 function recClip(text, spk) {
   const r = voiceRate(), sp = r <= 0.7 ? 's' : r < 1 ? 'm' : 'n', t = String(text).trim(), k = fnv(t), cl = REC.idx.clips;
   const kd = spk ? fnv(`spk:${spk}|${t}`) : null;
-  const c = (kd && (cl[sp] || {})[kd]) || (sp === 's' && (cl.v || {})[k]) || (cl[sp] || {})[k] || (cl.n || {})[k];
+  const c = (kd && (cl[sp] || {})[kd]) || (!spk && (cl.t || {})[k]) || (sp === 's' && (cl.v || {})[k]) || (cl[sp] || {})[k] || (cl.n || {})[k];
   return c ? { file: REC.idx.files[c[0]], a: c[1] / 1000, z: c[2] / 1000, rate: 1 } : null;
 }
 function recBuf(file) {
@@ -4623,10 +4784,21 @@ function setRowHtml(s) {
   const st = S.sets[s.id], n = s.items.reduce((a, it) => a + Math.max(1, inputsOf(s, it).length), 0);
   return `<button type="button" class="set-row" data-open-set="${s.id}"><span class="u-tag">U${s.u}</span><span><span class="set-src">${esc(s.src)}</span><span class="set-title">${isListenSet(s) ? LTAG : ''}${esc(s.title)}</span></span><span class="badge ${st && st.got === st.max ? 'full' : ''}">${st ? `${st.got}/${st.max}` : `${n} q`}</span></button>`;
 }
+// Long lists by unit (Book exercises, Grammar): each unit folds, so the page stays short. Open are the unit
+// you are on in Learn and any unit you opened or came back from. Never folded when a filter already narrows the list.
+const FOLD = { b: null, g: null };
+function foldOpen(k) { if (!FOLD[k]) FOLD[k] = new Set([lCurUnit()]); return FOLD[k]; }
+function foldUnit(k, u, inner, sub) {
+  return `<details class="u-fold" data-fold="${k}" data-u="${u}"${foldOpen(k).has(u) ? ' open' : ''}><summary><span>${esc(UNIT_NAMES[u] || 'Unit ' + u)}</span><span class="muted small">${esc(sub)}</span></summary>${inner}</details>`;
+}
+document.addEventListener('toggle', e => { const d = e.target; if (d && d.matches && d.matches('details.u-fold')) { const o = foldOpen(d.dataset.fold), u = +d.dataset.u; if (d.open) o.add(u); else o.delete(u); } }, true);
 function bookByBook(vis) {
   const secs = [];
   bookSort(vis).forEach(s => { const k = s.u + '|' + bookSec(s); let g = secs.find(x => x.k === k); if (!g) secs.push(g = { k, label: bookSec(s), ss: [] }); g.ss.push(s); });
-  return secs.map(g => `<section class="cat"><h2>${esc(g.label)}</h2>${g.ss.map(setRowHtml).join('')}</section>`).join('');
+  const html = g => `<section class="cat"><h2>${esc(g.label)}</h2>${g.ss.map(setRowHtml).join('')}</section>`;
+  if (B.unit !== 'all' || B.fav) return secs.map(html).join('');
+  const us = [...new Set(vis.map(x => x.u))].sort((a, b) => a - b);
+  return us.map(u => { const ss = vis.filter(x => x.u === u), done = ss.filter(x => S.sets[x.id]).length; return foldUnit('b', u, secs.filter(g => g.ss[0].u === u).map(html).join(''), `${ss.length} exercises${done ? ` · ${done} done` : ''}`); }).join('');
 }
 function visibleSets() { return SETS.filter(s => (B.unit === 'all' || s.u === +B.unit) && (!B.fav || favUnitsOf(s).some(u => isFav(u.key))) && !(noListenOn() && isListenSet(s))); }
 function renderBook() {
@@ -4640,7 +4812,7 @@ function renderBook() {
 }
 function renderBookSet() {
   const list = bookOrd() === 'book' ? bookSort(visibleSets()) : visibleSets().sort((a, b) => CATS.findIndex(c => c[0] === a.cat) - CATS.findIndex(c => c[0] === b.cat));
-  const set0 = SETMAP[B.set], k = list.indexOf(set0); const fu = B.fav ? favUnitsOf(set0).filter(u => isFav(u.key)) : []; const set = fu.length ? synSubset(set0, fu, 'syn:bfav:' + set0.id) : set0;
+  const set0 = SETMAP[B.set], k = list.indexOf(set0); if (set0 && set0.u !== undefined) foldOpen('b').add(set0.u); const fu = B.fav ? favUnitsOf(set0).filter(u => isFav(u.key)) : []; const set = fu.length ? synSubset(set0, fu, 'syn:bfav:' + set0.id) : set0;
   main.innerHTML = `<nav class="crumbs"><button type="button" class="link" data-back-book>← All exercises</button><span class="muted">${esc(CATS.find(c => c[0] === set.cat)[1])}</span></nav>
     <h1 class="view-title">${esc(set.src)}</h1><div id="b-work"></div>
     <div class="pager">${k > 0 ? `<button type="button" class="btn" data-open-set="${list[k - 1].id}">← Previous exercise</button>` : '<span></span>'}${k < list.length - 1 ? `<button type="button" class="btn" data-open-set="${list[k + 1].id}">Next exercise →</button>` : ''}</div>`;
@@ -4652,12 +4824,13 @@ function renderBookSet() {
 const G = { id: null };
 function renderGrammar() {
   if (!G.id) {
-    main.innerHTML = `${pageHead('Grammar', { cap: 'Rules with drills', how: 'h2' })}${howto('h2', `<p>Each page explains one rule from the language points in 1.3 and 2.3 and the notes after the texts. You get the rule in plain words, examples with pinyin and English (tap the speaker to hear them), the typical mistakes marked in red, and a short drill at the bottom.</p><p>The drill works like the book exercises: type your answers, then “Check answers”. Use the buttons at the bottom of a page to go to the previous or next point.</p>`)}
-      <div class="frow"><span class="flabel">Show</span>${chip('★ Only favourites', !!G.fav, 'data-gfav')}</div>
-      ${[1, 2, 3, 4, 5].map(u => `<section class="cat"><h2>${UNIT_NAMES[u]}</h2>${GRAMMAR.filter(g => g.u === u && (!G.fav || favUnitsOf(g.drill).some(x => isFav(x.key)))).map(g => { const st = S.sets['gd-' + g.id]; return `<button type="button" class="set-row g-row" data-gram="${g.id}"><span class="g-zh">${esc(g.zh)}</span><span class="set-src">${esc(g.title)}</span><span class="badge ${st && st.got === st.max ? 'full' : ''}">${st ? `${st.got}/${st.max}` : 'drill'}</span></button>`; }).join('')}</section>`).join('')}`;
+    const sumOn = G.mode === 'sum', rowsOf = u => GRAMMAR.filter(g => g.u === u && (!G.fav || favUnitsOf(g.drill).some(x => isFav(x.key)))).map(g => { const st = S.sets['gd-' + g.id]; return `<button type="button" class="set-row g-row" data-gram="${g.id}"><span class="g-zh">${esc(g.zh)}</span><span class="set-src">${esc(g.title)}</span><span class="badge ${st && st.got === st.max ? 'full' : ''}">${st ? `${st.got}/${st.max}` : 'drill'}</span></button>`; }).join('');
+    main.innerHTML = `${pageHead('Grammar', { cap: sumOn ? 'Each unit on one page' : 'Rules with drills', how: 'h2' })}${howto('h2', `<p>Each page explains one rule from the language points in 1.3 and 2.3 and the notes after the texts. You get the rule in plain words, examples with pinyin and English (tap the speaker to hear them), the typical mistakes marked in red, and a short drill at the bottom.</p><p>The drill works like the book exercises: type your answers, then “Check answers”. Use the buttons at the bottom of a page to go to the previous or next point.</p><p><b>Summary</b> shows the grammar of a unit on one page: every rule in a line or two with an example, and the usual mistakes under “Watch out”. You can print it.</p>`)}
+      <div class="frow"><span class="flabel">Show</span><div class="seg" role="group" aria-label="Show"><button type="button" aria-pressed="${!sumOn}" data-gmode="drills">Drills</button><button type="button" aria-pressed="${sumOn}" data-gmode="sum">Summary</button></div>${sumOn ? '' : chip('★ Only favourites', !!G.fav, 'data-gfav')}</div>
+      ${sumOn ? gsumHtml() : [1, 2, 3, 4, 5].map(u => { const rows = rowsOf(u); if (G.fav) return `<section class="cat"><h2>${UNIT_NAMES[u]}</h2>${rows}</section>`; const n = GRAMMAR.filter(g => g.u === u).length; return foldUnit('g', u, `<div class="cat">${rows}</div>`, `${n} rules`); }).join('')}`;
     return;
   }
-  const k = GRAMMAR.findIndex(g => g.id === G.id), g = GRAMMAR[k];
+  const k = GRAMMAR.findIndex(g => g.id === G.id), g = GRAMMAR[k]; if (g) foldOpen('g').add(g.u);
   const body = g.body.map(b => {
     if (b.p) return `<p>${esc(b.p)}</p>`;
     if (b.h) return `<h3>${esc(b.h)}</h3>`;
@@ -4670,6 +4843,67 @@ function renderGrammar() {
     <div class="pager">${k > 0 ? `<button type="button" class="btn" data-gram="${GRAMMAR[k - 1].id}">← ${esc(GRAMMAR[k - 1].title)}</button>` : '<span></span>'}${k < GRAMMAR.length - 1 ? `<button type="button" class="btn" data-gram="${GRAMMAR[k + 1].id}">${esc(GRAMMAR[k + 1].title)} →</button>` : ''}</div>`;
   { const fu = G.fav ? favUnitsOf(g.drill).filter(u => isFav(u.key)) : []; mountWork($('#g-work'), fu.length ? synSubset(g.drill, fu, 'syn:gfav:' + g.id) : g.drill); }
   window.scrollTo({ top: 0 });
+}
+
+/* ----- grammar on one page (GSUM in data.js): Grammar → Summary, the link under each unit in Learn, print ----- */
+const gsumUnits = () => Object.keys(typeof GSUM === 'undefined' ? {} : GSUM).map(Number).sort((a, b) => a - b);
+// the level that teaches a rule, by name and number as the Learn map shows it now
+function gsumLevel(id) { const lv = LEVELS.find(l => l.id === id); if (!lv) return null; const k = LEVELS.filter(l => l.unit === lv.unit).indexOf(lv); return { lv, label: `Unit ${lv.unit} · ${k + 1} · ${lv.title}` }; }
+function gsumHtml() {
+  const us = gsumUnits(); if (!us.length) return '<p class="empty">Coming soon.</p>';
+  if (!us.includes(G.su)) G.su = us.includes(lCurUnit()) ? lCurUnit() : us[us.length - 1];
+  const d = GSUM[G.su];
+  const pts = d.points.map(p => { const L = p.lv && gsumLevel(p.lv), gr = p.g && GRAMMAR.find(g => g.id === p.g);
+    return `<section class="gs-pt"><h3>${esc(p.t)}</h3><p>${esc(p.x)}</p><div class="exs">${p.ex.map(([h, py, e]) => `<div class="ex"><div class="ex-hz">${esc(h)} ${sayBtn(h, 'sm')}</div><div class="py-line">${colorPy(py)}</div><div class="ex-en">${esc(e)}</div></div>`).join('')}</div>
+      <p class="gs-links small">${L ? `<button type="button" class="link" data-gslv="${L.lv.id}">Learn: ${esc(L.label)}</button>` : ''}${gr ? `<button type="button" class="link" data-gram="${gr.id}">Drill: ${esc(gr.title)}</button>` : ''}</p></section>`; }).join('');
+  const watch = d.watch.length ? `<section class="gs-watch"><h3>Watch out</h3>${d.watch.map(([no, yes, why]) => `<div class="gs-w"><span class="gs-no">✗ ${esc(no)}</span><span class="gs-yes">✓ ${esc(yes)}</span><span class="muted small">${esc(why)}</span></div>`).join('')}</section>` : '';
+  return `<div class="frow"><span class="flabel">Unit</span><div class="seg" role="group" aria-label="Unit">${us.map(u => `<button type="button" aria-pressed="${u === G.su}" data-gsu="${u}">Unit ${u}</button>`).join('')}</div><button type="button" class="btn sm" data-gsprint>Print</button></div>
+    <h2 class="gs-h">Unit ${G.su} · ${esc(LUNITS[G.su] || '')}</h2>${pts}${watch}`;
+}
+function gsumPrint() {
+  const d = GSUM[G.su]; if (!d) return;
+  const html = `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Panda Chinese · Unit ${G.su} grammar</title>
+<style>${'\x40'}page{size:A4;margin:14mm}body{margin:0;padding:16px;font:14px/1.45 system-ui,-apple-system,"Segoe UI",sans-serif;color:#1B1A17;background:#fff}.bar{margin:0 0 14px}.bar button{font:600 15px system-ui;padding:9px 18px;border:1.5px solid #1B1A17;background:#1B1A17;color:#fff;border-radius:6px;cursor:pointer}${'\x40'}media print{.bar{display:none}body{padding:0}}
+h1{font-size:20px;margin:0 0 12px}h2{font-size:15px;margin:0 0 2px}.pt{break-inside:avoid;padding:8px 0;border-bottom:1px solid #E4DCCB}.pt p{margin:0 0 4px}.ex{margin:2px 0 0 12px}.hz{font:600 17px "Noto Serif SC","Songti SC","SimSun",serif}.py{color:#5E584C}.w{break-inside:avoid;padding:4px 0}.no{color:#A8281C;margin-right:14px}.yes{color:#2E6B3F;margin-right:14px}.foot{font-size:11px;color:#8A8270;margin-top:14px}</style></head><body>
+<div class="bar"><button type="button" onclick="window.print()">Print or save as PDF</button></div>
+<h1>Unit ${G.su} · ${esc(LUNITS[G.su] || '')}: grammar on one page</h1>
+${d.points.map(p => `<div class="pt"><h2>${esc(p.t)}</h2><p>${esc(p.x)}</p>${p.ex.map(([h, py, e]) => `<div class="ex"><span class="hz">${esc(h)}</span> <span class="py">${esc(py)}</span> · ${esc(e)}</div>`).join('')}</div>`).join('')}
+${d.watch.length ? `<h2 style="margin-top:14px">Watch out</h2>${d.watch.map(([no, yes, why]) => `<div class="w"><span class="no">✗ <span class="hz">${esc(no)}</span></span><span class="yes">✓ <span class="hz">${esc(yes)}</span></span>${esc(why)}</div>`).join('')}` : ''}
+<p class="foot">panda-chinese.github.io · Contemporary Chinese 1</p></body></html>`;
+  const url = URL.createObjectURL(new Blob([html], { type: 'text/html' }));
+  if (!window.open(url, '_blank')) toast('Your browser blocked the new tab.');
+}
+document.addEventListener('click', e => {
+  const t = e.target.closest('button'); if (!t) return; const d = t.dataset;
+  if (d.gmode) { G.mode = d.gmode; G.id = null; return renderGrammar(); }
+  if (d.gsu) { G.su = +d.gsu; return renderGrammar(); }
+  if (d.gsprint !== undefined) return gsumPrint();
+  if (d.gsum) { G.mode = 'sum'; G.id = null; G.su = +d.gsum; setFocus(false); if (view === 'grammar') { renderGrammar(); window.scrollTo({ top: 0 }); } else navTo('grammar'); return; }
+  if (d.gslv) { const lv = LEVELS.find(l => l.id === d.gslv); if (!lv) return; if (view !== 'learn') { navTo('learn'); setTimeout(() => lOpen(lv.id), 150); } else { lPath(); lOpen(lv.id); } return; }
+});
+
+/* ----- your last results (1.2.0): Practice test and Quick challenge results are kept in S.res (newest first, at most 30);
+   the Mock exam uses its own history. Computers (from 1100 px): a column on the right of the start page; phones: the last three below. ----- */
+function resAdd(kind, o) { S.res = S.res || {}; const a = Array.isArray(S.res[kind]) ? S.res[kind] : []; a.unshift({ t: Date.now(), ...o }); S.res[kind] = a.slice(0, 30); save(); }
+function resList(kind) {
+  if (kind === 'mock') return (MK.hist || []).filter(h => h && h.max).map(h => ({ t: h.t || 0, when: h.when, pct: Math.round(100 * (h.got || 0) / h.max), got: h.got || 0, max: h.max }));
+  return ((S.res || {})[kind] || []).filter(r => r && r.max);
+}
+const resDate = r => r.t ? new Date(r.t).toLocaleDateString(undefined, { day: 'numeric', month: 'short' }) : (r.when || '').split(' ')[0];
+function resPanelHtml(kind) {
+  const L = resList(kind);
+  if (!L.length) return `<h2 class="cap">Your last results</h2><p class="small muted">Your results will show here after your first ${kind === 'qc' ? 'challenge' : kind === 'mock' ? 'mock exam' : 'test'}.</p>`;
+  const last = L.slice(0, 10).reverse(), avg = Math.round(L.slice(0, 5).reduce((a, r) => a + r.pct, 0) / Math.min(5, L.length));
+  const bars = last.length > 1 ? `<div class="res-chart" role="img" aria-label="Your last ${last.length} results, oldest first: ${last.map(r => r.pct + '%').join(', ')}">${last.map(r => `<span class="res-b ${r.pct >= 90 ? 'hi' : r.pct >= 60 ? 'mid' : 'lo'}" style="height:${Math.max(4, r.pct)}%" title="${esc(resDate(r))}: ${r.pct}%"></span>`).join('')}</div>` : '';
+  return `<h2 class="cap">Your last results</h2>${bars}<p class="small muted res-avg">Average of the last ${Math.min(5, L.length)}: <b>${avg}%</b></p>
+    <ol class="res-list">${L.slice(0, 5).map(r => `<li><span>${esc(resDate(r))}</span><b>${r.pct}%</b><span class="muted small">${r.got} / ${r.max}${r.units ? ' · ' + esc(r.units) : ''}</span></li>`).join('')}</ol>`;
+}
+// puts the panel next to (computers) or under (phones) what the page already shows
+function resSide(kind) {
+  const w = document.createElement('div'), l = document.createElement('div');
+  w.className = 'res-wrap res-' + kind + (resList(kind).length ? '' : ' res-none'); l.className = 'res-main';
+  while (main.firstChild) l.appendChild(main.firstChild);
+  w.appendChild(l); w.insertAdjacentHTML('beforeend', `<aside class="res-side">${resPanelHtml(kind)}</aside>`); main.appendChild(w);
 }
 
 /* ================= Test tab ================= */
@@ -4700,6 +4934,7 @@ function renderTest() {
         <div class="frow"><span class="flabel">Feedback</span><div class="seg"><button type="button" aria-pressed="${T.mode === 'each'}" data-tmode="each">After each question</button><button type="button" aria-pressed="${T.mode === 'exam'}" data-tmode="exam">At the end, like the exam</button></div></div>
         ${T.units.has(0) && !T.book ? '<p class="note">Unit 0 questions come from the books, so turn on “Questions from the books” to include them.</p>' : ''}
       </div>`;
+    resSide('test');
     return;
   }
   if (T.phase === 'run') return renderRun();
@@ -4743,6 +4978,7 @@ function renderResults() {
   let got = 0, max = 0;
   $$('.tq').forEach((el, n) => { if (T.results[n] === undefined) { let g = 0, m = 0; $$('.item', el).forEach(li => { const r = evalLi(li); g += r.got; m += r.max; }); T.results[n] = { got: g, max: m }; } el.hidden = false; el.classList.add('locked'); got += T.results[n].got; max += T.results[n].max; el.classList.toggle('q-wrong', T.results[n].got < T.results[n].max); });
   const pct = max ? Math.round((got / max) * 100) : 0;
+  if (T.savedFor !== T.qs) { T.savedFor = T.qs; if (max) resAdd('test', { pct, got, max, n: T.qs.length, units: unitsText(T.units, [0, 1, 2, 3, 4, 5]) }); }
   sfx(pct >= 90 ? 'done' : 'end');
   $('#t-count').textContent = ''; $('#t-bar').style.width = '100%';
   $('#t-run').insertAdjacentHTML('afterbegin', `<div class="t-result"><div class="t-score">${pct}%</div><div><b>${got} of ${max}</b> points. Every question is listed below with the correct answers.</div><label class="small"><input type="checkbox" id="t-onlywrong"> Show only questions with mistakes</label></div>`);
@@ -5043,6 +5279,7 @@ function mkMenu() {
       <p class="onscreen">With a timer, the test is submitted automatically when the time runs out.</p></div></div>
     ${Object.keys(S.favs || {}).some(k => k.startsWith('m:')) ? `<p><button type="button" class="btn" data-mkfavs>Practise your saved mock questions (${Object.keys(S.favs).filter(k => k.startsWith('m:')).length})</button></p>` : ''}
     ${MK.hist.length ? `<div class="mk-hist"><h2>Your mock exams on this device</h2><table>${MK.hist.slice(0, 10).map(h => `<tr><td>${esc(h.when)}</td><td>${h.got} / ${h.max || 100}${h.pending ? ` <span class="muted small">(${h.pending} pts not graded)</span>` : ''}</td></tr>`).join('')}</table></div>` : ''}`;
+  resSide('mock');
 }
 function renderMock(keepScroll) {
   if (!MK.test) return mkMenu();
@@ -5241,8 +5478,18 @@ function renderFavs() {
       if (!ks.length) return '';
       const go = FAVGO[cat];
       return `<section class="cat"><h2>${esc(cat)} <span class="cnt">${ks.length}</span></h2>${go ? `<div class="favrow"><button type="button" class="btn sm" data-favgo="${go[0]}">${esc(go[1])}</button></div>` : ''}
-        ${ks.map(k => `<div class="fav-row"><button type="button" class="fav-open" data-favopen="${esc(k)}"><span class="fl">${esc(favs[k].label)}</span>${favs[k].src ? `<span class="fs">${esc(favs[k].src)}</span>` : ''}</button><button type="button" class="icon-btn sm" data-favdel="${esc(k)}" aria-label="Remove from favourites" title="Remove from favourites">✕</button></div>`).join('')}</section>`;
-    }).join('') : '<p class="empty">No favourites yet. Tap ☆ next to any word or task to save it here.</p>'}`;
+        ${ks.map(k => favRowHtml(k, favs[k])).join('')}</section>`;
+    }).join('') : `<div class="fav-empty">${pandaSvg('happy', 'fav-panda')}<p><b>No favourites yet.</b></p><p class="muted">Tap ☆ next to any word or task to save it here. Then practise only your favourites in Words, Book exercises, Grammar, Practice test and Quick challenge.</p></div>`}`;
+}
+// a favourite word shows its pinyin and meaning and can be heard; a task shows where it is from
+function favRowHtml(k, f) {
+  const del = `<button type="button" class="icon-btn sm" data-favdel="${esc(k)}" aria-label="Remove from favourites" title="Remove from favourites">✕</button>`;
+  if (k.startsWith('w:')) {
+    const w = k.slice(2), bare = x => x.replace(/[！？。，!?.,\s]/g, ''), v = VOCAB.find(x => x.h === w) || VOCAB.find(x => bare(x.h) === bare(w));
+    const [h, p, e] = v ? [w, v.p, v.e] : VW(w);
+    return `<div class="fav-row fav-w"><button type="button" class="fav-open" data-favopen="${esc(k)}"><span class="fl">${esc(h)}</span><span class="fs"><span class="fp">${esc(p)}</span>${e ? ` · ${esc(e)}` : ''}</span></button><button type="button" class="icon-btn sm say" data-say="${esc(h)}" aria-label="Listen" title="Listen">🔊</button>${del}</div>`;
+  }
+  return `<div class="fav-row"><button type="button" class="fav-open" data-favopen="${esc(k)}"><span class="fl">${esc(f.label)}</span>${f.src ? `<span class="fs">${esc(f.src)}</span>` : ''}</button>${del}</div>`;
 }
 
 /* ----- help + backup ----- */
@@ -5399,7 +5646,7 @@ function lpHeroFix() {
   let mx = hgt(hero);
   const cap = $('.cap', probe), t = $('.hero-t', probe), s = $('.hero-s', probe), b = $('[data-lstart]', probe);
   for (const u of lUnits()) {
-    const lvs = LEVELS.filter(l => l.unit === u), nx = lvs.find(l => !prog[l.id]), h = nx || rec || lvs[lvs.length - 1];
+    const lvs = LEVELS.filter(l => l.unit === u), nx = lvs.find(l => !prog[l.id] && !lSkipped(l)), h = nx || rec || lvs[lvs.length - 1];
     const c = nx ? `${LEVELS.indexOf(h) ? 'Next lesson' : 'Start here'} · level ${lvs.indexOf(h) + 1} of ${lvs.length}` : rec ? `Unit ${u} complete · next lesson in Unit ${rec.unit}` : 'All levels done';
     if (cap) cap.innerHTML = c.split(' · ').map(x => `<span class="nw">${esc(x)}</span>`).join(' · ');
     if (t) t.textContent = h.title;
@@ -5524,6 +5771,7 @@ function renderQC() {
       <div class="frow"><span class="flabel">Include</span>${chip('Book exercises', QC.src.book, 'data-qcsrc="book"')}${chip('Words', QC.src.words, 'data-qcsrc="words"')}${chip('Grammar drills', QC.src.gram, 'data-qcsrc="gram"')}${chip('Writing characters', QC.src.write, 'data-qcsrc="write"')}</div>
       <div class="frow"><span class="flabel">Time</span><div class="seg">${[5, 10, 15, 20].map(m => `<button type="button" aria-pressed="${!valid && QC.min === m}" data-qcmin="${m}">${m} min</button>`).join('')}</div><label class="qc-custom">or <input class="in" id="qc-custom" type="number" min="1" max="60" inputmode="numeric" value="${esc(QC.custom)}" placeholder="custom" aria-label="Custom time in minutes"> min</label></div>
     </div>`;
+  resSide('qc');
 }
 const qcIsOpen = t => t.kind === 'set' && t.set.items.every(it => (it.type || t.set.type) === 'open');
 function qcTaskHtml(task, n) {
@@ -5589,6 +5837,7 @@ function qcFinish() {
   const rs = QC.res.filter(Boolean); let got = 0, max = 0, right = 0, counted = 0, sub = 0;
   rs.forEach(r => { got += r.got; max += r.max; if (r.max) { counted++; if (r.got === r.max) right++; } else sub++; });
   const pct = max ? Math.round(100 * got / max) : 100;
+  if (QC.savedFor !== QC.t0) { QC.savedFor = QC.t0; if (max) resAdd('qc', { pct, got, max, units: unitsText(QC.units, [0, 1, 2, 3, 4, 5]) }); }
   sfx(pct >= 90 ? 'done' : 'end');
   const band = pct < 60 ? 'facepalm' : pct < 70 ? 'awkward' : pct < 80 ? 'notbad' : pct < 90 ? 'happy' : 'ecstatic';
   const MSG = { facepalm: 'Oof. That one hurt. Have another go at the tricky ones.', awkward: 'Heh… a pass, but only just.', notbad: 'Not bad! A bit more practice and it’s solid.', happy: 'Great work, you really know this!', ecstatic: 'OUTSTANDING! Almost perfect. 太棒了！' };
@@ -5623,20 +5872,20 @@ function qcHandle(a) {
 document.addEventListener('click', e => {
   const t = e.target.closest('button'); if (!t) return; const d = t.dataset;
   if (d.fav) { e.preventDefault(); return toggleFav(t); }
-  if (d.favs !== undefined) { F.open = null; if (location.hash === '#favourites') return renderFavs(); location.hash = 'favourites'; return; }
+  if (d.favs !== undefined) { F.open = null; if (location.hash === '#favourites') return renderFavs(); navTo('favourites'); return; }
   if (d.help !== undefined) return openHelp();
   if (d.favopen) { const k = d.favopen; if (k.startsWith('w:')) return openWord(k.slice(2)); F.open = k; setFocus(true); return renderFavs(); }
   if (d.favdel) { if (S.favs) delete S.favs[d.favdel]; save(); return renderFavs(); }
   if (d.favback !== undefined) { F.open = null; setFocus(false); return renderFavs(); }
   if (d.favgo) {
     const g = d.favgo;
-    if (g === 'words') { C.fav = true; C.screen = 'menu'; location.hash = 'characters'; }
-    else if (g === 'book') { B.fav = true; B.set = null; location.hash = 'exercises'; }
-    else if (g === 'grammar') { G.fav = true; G.id = null; location.hash = 'grammar'; }
-    else if (g === 'test') { T.fav = true; T.phase = 'setup'; location.hash = 'test'; }
+    if (g === 'words') { C.fav = true; C.screen = 'menu'; navTo('characters'); }
+    else if (g === 'book') { B.fav = true; B.set = null; navTo('exercises'); }
+    else if (g === 'grammar') { G.fav = true; G.id = null; navTo('grammar'); }
+    else if (g === 'test') { T.fav = true; T.phase = 'setup'; navTo('test'); }
     return;
   }
-  if (d.mkfavs !== undefined) { F.open = null; location.hash = 'favourites'; return; }
+  if (d.mkfavs !== undefined) { F.open = null; navTo('favourites'); return; }
   if (d.bfav !== undefined) { B.fav = !B.fav; return renderBook(); }
   if (d.gfav !== undefined) { G.fav = !G.fav; return renderGrammar(); }
   if (d.wfav !== undefined) { W.fav = !W.fav; W.list = false; W.i = 0; return renderWriting(); }
@@ -6363,6 +6612,90 @@ LEVELS.push(
       LSQ('因为我有很多中国朋友。', ['Because I have many Chinese friends.', 'Why do you have many Chinese friends?', 'I don’t have Chinese friends.']),
       DRQ('为')
     ] },
+  // 1.2.0: extra Unit 3 levels from the class materials (not from the textbook). noRun: never in Panda Run, so old challenges keep their walls.
+  { id: 'u3-16', unit: 3, noRun: true, isNew: true, book: 'Class materials', icon: '只', title: 'Measure words: 只 and 种', desc: 'Count animals with 只 and kinds of things with 种.',
+    cards: [
+      { k: 'intro', html: 'This level comes from the <b>class materials</b>. The words 只 (zhī), 种, 狗 and 水果 are <b>extra words</b>, not in the Unit 3 vocabulary of the textbook.' },
+      { k: 'words', list: WL(['狗', 'gǒu', 'dog'], ['一只狗', 'yì zhī gǒu', 'one dog (只 zhī: measure word for animals)'], ['种', 'zhǒng', 'kind, type'], ['水果', 'shuǐguǒ', 'fruit']) },
+      { k: 'rule', title: '只 for animals', html: 'For animals the measure word is <b>只</b> (zhī). Like 个 and 口, it goes between the number and the noun.', ex: [['一只狗', 'yì zhī gǒu', 'one dog'], ['我家有两只狗。', 'Wǒ jiā yǒu liǎng zhī gǒu.', 'We have two dogs at home.'], ['你有几只狗？', 'Nǐ yǒu jǐ zhī gǒu?', 'How many dogs do you have?']] },
+      { k: 'rule', title: '种: a kind of', html: '<b>种</b> (zhǒng) counts <b>kinds</b> of things: 二十种水果 is twenty kinds of fruit, not twenty pieces.', ex: [['二十种水果', 'èrshí zhǒng shuǐguǒ', 'twenty kinds of fruit'], ['我喜欢这种茶。', 'Wǒ xǐhuan zhè zhǒng chá.', 'I like this kind of tea.']] },
+      { k: 'rule', title: 'One character, two readings', html: 'You know <b>只</b> from Unit 1 as <b>zhǐ</b>, “only”: 他只说中文. As a measure word it is read <b>zhī</b>: 一只狗.', ex: [['他只说中文。', 'Tā zhǐ shuō Zhōngwén.', 'He only speaks Chinese.'], ['两只狗', 'liǎng zhī gǒu', 'two dogs']] }
+    ],
+    quiz: [
+      MCQ('How do you say <b>one dog</b>?', ['一只狗', '一个狗', '一口狗']),
+      MCQ('Fill in: 我家有三___狗。', ['只', '口', '种']),
+      MCQ('Fill in: 这儿有二十___水果。 (twenty kinds of fruit)', ['种', '只', '口']),
+      MCQ('In <b>两只狗</b>, 只 is read…', ['zhī', 'zhǐ', 'zhì']),
+      MCQ('In <b>他只说中文</b>, 只 means…', ['only', 'a measure word for animals', 'kind, type']),
+      TLQ('Build: <b>We have two dogs at home.</b>', ['我', '家', '有', '两', '只', '狗', '个'], '我家有两只狗'),
+      TLQ('Build: <b>I like this kind of tea.</b>', ['我', '喜欢', '这', '种', '茶', '只'], '我喜欢这种茶'),
+      MTQ(['只', 'for animals'], ['口', 'for family members'], ['种', 'kind, type'], ['个', 'the most common measure word']),
+      PYQ('狗', 'gǒu'),
+      LSQ('我有一只狗。', ['I have a dog.', 'I have a child.', 'I have a friend.'])
+    ] },
+  { id: 'u3-17', unit: 3, noRun: true, isNew: true, book: 'Class materials', icon: '几', title: '几 or 多少?', desc: 'Ask “how many” the right way, and say “not have” with 没有, never 不有.',
+    cards: [
+      { k: 'rule', title: '几: a small number', html: '<b>几</b> expects a <b>small number</b> (usually under ten), and it always needs a measure word.', ex: [['你有几个孩子？', 'Nǐ yǒu jǐ gè háizi?', 'How many children do you have?'], ['你家有几口人？', 'Nǐ jiā yǒu jǐ kǒu rén?', 'How many people are there in your family?']] },
+      { k: 'rule', title: '多少: any number', html: '<b>多少</b> works for <b>any number</b>, big or small. The measure word is often left out.', ex: [['你们学校有多少学生？', 'Nǐmen xuéxiào yǒu duōshao xuésheng?', 'How many students are there at your school?'], ['加拿大有多少人？', 'Jiānádà yǒu duōshao rén?', 'How many people are there in Canada?']] },
+      { k: 'rule', title: '没有, never 不有', html: 'The “not” of <b>有</b> is always <b>没有</b>. 不有 is wrong.', ex: [['我没有孩子。', 'Wǒ méiyǒu háizi.', 'I don’t have children.'], ['他没有中国朋友。', 'Tā méiyǒu Zhōngguó péngyou.', 'He has no Chinese friends.']] }
+    ],
+    quiz: [
+      MCQ('Ask a parent: <b>How many children do you have?</b>', ['你有几个孩子？', '你有几孩子？', '你有孩子几个？']),
+      MCQ('Ask about a big school: <b>How many students are there?</b>', ['你们学校有多少学生？', '你们学校有几学生？', '你们学校有学生几？']),
+      MCQ('Which one is <b>wrong</b>?', ['你家有几人？', '你家有几口人？', '你家有多少人？']),
+      MCQ('Fill in: 我___孩子。 (I don’t have children.)', ['没有', '不有', '不是']),
+      MCQ('Fill in: 中国有___人？', ['多少', '几', '两']),
+      TLQ('Build: <b>How many Chinese friends do you have?</b>', ['你', '有', '几', '个', '中国', '朋友', '多'], '你有几个中国朋友'),
+      TLQ('Build: <b>I don’t have Chinese friends.</b>', ['我', '没', '有', '中国', '朋友', '不'], '我没有中国朋友'),
+      MTQ(['几', 'how many (a small number)'], ['多少', 'how many (any number)'], ['没有', 'not have'], ['两', 'two (before a measure word)']),
+      LSQ('你们学校有多少学生？', ['How many students are there at your school?', 'How many teachers are there at your school?', 'Is your school big?'])
+    ] },
+  { id: 'u3-18', unit: 3, noRun: true, isNew: true, book: 'Class materials', icon: '的', title: 'With or without 的', desc: 'Leave out 的 for family, friends and groups: 我妈妈, 我们学校. Keep it for things: 我的名字.',
+    cards: [
+      { k: 'rule', title: '的 shows whose it is', html: '<b>的</b> works like ’s in English: 老师的名字 is the teacher’s name.', ex: [['老师的名字', 'lǎoshī de míngzi', 'the teacher’s name'], ['这是我的电话号码。', 'Zhè shì wǒ de diànhuà hàomǎ.', 'This is my phone number.']] },
+      { k: 'rule', title: 'Close people and groups: no 的', html: 'For <b>family</b>, <b>close friends</b> and <b>groups you belong to</b>, 的 is usually left out.', ex: [['我妈妈', 'wǒ māma', 'my mum'], ['我朋友', 'wǒ péngyou', 'my friend'], ['我家', 'wǒ jiā', 'my family, my home'], ['我们学校', 'wǒmen xuéxiào', 'our school']] },
+      { k: 'rule', title: 'Things: keep 的', html: 'For <b>things</b>, keep 的: 我的名字, 你的电话号码. (我的妈妈 is not wrong, but 我妈妈 is more common.)', ex: [['我爸爸妈妈都是老师。', 'Wǒ bàba māma dōu shì lǎoshī.', 'My dad and mum are both teachers.']] }
+    ],
+    quiz: [
+      MCQ('Which is the most common way to say <b>my mum</b>?', ['我妈妈', '我妈妈的', '妈妈我']),
+      MCQ('Which is the most common way to say <b>our school</b>?', ['我们学校', '学校我们', '我们学校的']),
+      MCQ('How do you say <b>the teacher’s name</b>?', ['老师的名字', '老师名字的', '名字的老师']),
+      MCQ('In which one is 的 usually <b>left out</b>?', ['我家', '我的名字', '老师的电话号码']),
+      TLQ('Build: <b>My dad and mum are both teachers.</b>', ['我', '爸爸', '妈妈', '都', '是', '老师', '的'], '我爸爸妈妈都是老师'),
+      TLQ('Build: <b>What is your teacher’s name?</b>', ['你们', '老师', '叫', '什么', '名字', '的'], '你们老师叫什么名字'),
+      LSQ('这是我的电话号码。', ['This is my phone number.', 'This is my email.', 'What is your phone number?'])
+    ] },
+  { id: 'u3-19', unit: 3, noRun: true, isNew: true, book: 'Class materials', icon: '或', title: '还是 or 或者', desc: 'Two words for “or”: 还是 in questions, 或者 in statements.',
+    cards: [
+      { k: 'intro', html: 'You know <b>还是</b> from Unit 1. <b>或者</b> comes later in the textbook (Unit 4): here is a first look, from the class materials.' },
+      { k: 'words', list: WL('还是', ['或者', 'huòzhě', 'or (in statements)']) },
+      { k: 'rule', title: '还是 asks you to choose', html: 'In a <b>question</b> “A or B?”, “or” is <b>还是</b>.', ex: [['你是老师还是学生？', 'Nǐ shì lǎoshī háishi xuésheng?', 'Are you a teacher or a student?'], ['男孩儿还是女孩儿？', 'Nánháir háishi nǚháir?', 'A boy or a girl?']] },
+      { k: 'rule', title: '或者: either is fine', html: 'In a <b>statement</b>, “or” is <b>或者</b>: A or B, both are possible.', ex: [['加拿大人说英语或者法语。', 'Jiānádàrén shuō Yīngyǔ huòzhě Fǎyǔ.', 'Canadians speak English or French.'], ['你可以给我打电话或者发电子邮件。', 'Nǐ kěyǐ gěi wǒ dǎ diànhuà huòzhě fā diànzǐ yóujiàn.', 'You can call me or send me an email.']] }
+    ],
+    quiz: [
+      MCQ('Fill in: 你说英语___法语？', ['还是', '或者', '和']),
+      MCQ('Fill in: 加拿大人说英语___法语。', ['或者', '还是', '吗']),
+      MCQ('Which word is “or” in a <b>question</b>?', ['还是', '或者', '也']),
+      MCQ('Fill in: 你可以给我打电话___发电子邮件。', ['或者', '还是', '都']),
+      TLQ('Build: <b>Are you a teacher or a student?</b>', ['你', '是', '老师', '还是', '学生', '或者'], '你是老师还是学生'),
+      TLQ('Build: <b>You can call me or send me an email.</b>', ['你', '可以', '给我打电话', '或者', '发电子邮件', '还是'], '你可以给我打电话或者发电子邮件'),
+      PYQ('或者', 'huòzhě'),
+      LSQ('你是中国人还是加拿大人？', ['Are you Chinese or Canadian?', 'Are you Chinese?', 'Is he Chinese or Canadian?'])
+    ] },
+  { id: 'u3-20', unit: 3, noRun: true, isNew: true, book: 'Class materials', icon: '介', title: 'Introduce yourself: 自我介绍', desc: 'Put everything together: your name, country, age, family and where you study.',
+    cards: [
+      { k: 'intro', html: '<b>自我介绍</b> (zìwǒ jièshào, introducing yourself) is an <b>extra word</b> from the class materials. Everything else here you already know from earlier units.' },
+      { k: 'rule', title: 'A short self-introduction', html: 'Start with a greeting and your name, then say where you are from, your age, your family and where you study. End with 很高兴认识你们！', ex: [['你们好！我叫马丁。', 'Nǐmen hǎo! Wǒ jiào Mǎdīng.', 'Hello everyone! My name is Martin.'], ['我是澳大利亚人，我二十岁。', 'Wǒ shì Àodàlìyàrén, wǒ èrshí suì.', 'I’m Australian and I’m twenty.'], ['我家有四口人：爸爸、妈妈、哥哥和我。', 'Wǒ jiā yǒu sì kǒu rén: bàba, māma, gēge hé wǒ.', 'There are four people in my family: my dad, my mum, my elder brother and me.'], ['我在东方学院学习中文。', 'Wǒ zài Dōngfāng Xuéyuàn xuéxí Zhōngwén.', 'I study Chinese at Eastern College.'], ['很高兴认识你们！', 'Hěn gāoxìng rènshi nǐmen!', 'Nice to meet you all!']] }
+    ],
+    quiz: [
+      MCQ('You want to say your name. Which one is right?', ['我叫马丁。', '我是叫马丁。', '我名字马丁。']),
+      MCQ('How do you say your age?', ['我二十岁。', '我是二十岁。', '我有二十。']),
+      MCQ('Which sentence says where you study?', ['我在东方学院学习中文。', '我学习中文东方学院。', '我东方学院学习在中文。']),
+      MCQ('How do you <b>end</b> your introduction?', ['很高兴认识你们！', '你们好！', '你叫什么名字？']),
+      TLQ('Build: <b>There are four people in my family.</b>', ['我', '家', '有', '四', '口', '人', '个'], '我家有四口人'),
+      TLQ('Build: <b>I study Chinese at Eastern College.</b>', ['我', '在', '东方学院', '学习', '中文', '是'], '我在东方学院学习中文'),
+      LSQ('我叫王英，是加拿大人。', ['My name is Wang Ying and I’m Canadian.', 'My name is Wang Ying and I’m American.', 'Wang Ying is my Canadian friend.'])
+    ] },
   { id: 'u3-14', unit: 3, book: 'Texts 3.1–3.2', icon: '读', title: 'Reading: family and school', desc: 'Read a conversation with everything from Unit 3, then answer questions about it.',
     dialog: [['王英', '马丁，你家有几口人？', 'Mǎdīng, nǐ jiā yǒu jǐ kǒu rén?', 'Martin, how many people are there in your family?'], ['马丁', '五口人。我爸爸、妈妈，一个哥哥，一个妹妹和我。', 'Wǔ kǒu rén. Wǒ bàba, māma, yí gè gēge, yí gè mèimei hé wǒ.', 'Five. My dad, my mum, an elder brother (哥哥), a younger sister (妹妹) and me.'], ['王英', '你妹妹多大？', 'Nǐ mèimei duō dà?', 'How old is your younger sister?'], ['马丁', '她八岁，非常可爱。', 'Tā bā suì, fēicháng kě’ài.', 'She is eight, and very cute.'], ['王英', '你哥哥在哪儿工作？', 'Nǐ gēge zài nǎr gōngzuò?', 'Where does your elder brother work?'], ['马丁', '他在一个进出口公司工作。老板让他去中国的分公司工作。', 'Tā zài yí gè jìn-chūkǒu gōngsī gōngzuò. Lǎobǎn ràng tā qù Zhōngguó de fēn gōngsī gōngzuò.', 'He works at an import and export company. The boss is having him go and work at the branch in China.'], ['王英', '你为什么学习中文？', 'Nǐ wèi shénme xuéxí Zhōngwén?', 'Why are you studying Chinese?'], ['马丁', '因为我也想去中国。我想去那儿学习。', 'Yīnwèi wǒ yě xiǎng qù Zhōngguó. Wǒ xiǎng qù nàr xuéxí.', 'Because I want to go to China too. I want to go there to study.'], ['王英', '我们学校有多少人学习中文？', 'Wǒmen xuéxiào yǒu duōshao rén xuéxí Zhōngwén?', 'How many people study Chinese at our school?'], ['马丁', '我想，大概有三百人。', 'Wǒ xiǎng, dàgài yǒu sānbǎi rén.', 'About three hundred, I think.']],
     cards: [{ k: 'dialog', title: 'Wang Ying asks Martin about his family' }],
@@ -6916,9 +7249,23 @@ function ziMasterQ(c, prevKind) {
   for (const k of ks) { const q = ziQ(c, k, pool, lv.unit); if (q && q.o.length >= 3 && new Set(q.o).size === q.o.length) return { ...q, kind: k, ziMaster: true }; }
   return null;
 }
+// Characters with a second reading taught in the app (1.2.0). The word cards, strength and favourites stay keyed by the
+// character (its main reading); the windows show the other reading, and quiz options never offer it as a "wrong" answer.
+const POLY = { '只': [['zhī', 'measure word for animals', '一只狗', 'yì zhī gǒu']] };
+const polyHtml = c => (POLY[c] || []).map(([p, m, ex, exp]) => `<div class="poly small">Also read <b>${colorPy(p)}</b>: ${esc(m)}${ex ? ` · <span class="hzf">${esc(ex)}</span> ${esc(exp)} ${sayBtn(ex, 'sm')}` : ''}</div>`).join('');
+// "How do you read 只?" builds wrong options from the other tones: one of them (zhī) is also right, so it is swapped for another tone
+function polyFix(q) {
+  if (!q || q.t !== 'mc' || !q.zi || !POLY[q.zi] || !/How do you read/.test(q.q || '')) return q;
+  const alt = POLY[q.zi].map(x => x[0].normalize('NFC')), right = q.o[q.c || 0];
+  if (!q.o.some((o, i) => i !== (q.c || 0) && alt.includes(String(o).normalize('NFC')))) return q;
+  const base = String(right).normalize('NFD').replace(/[̀́̄̌]/g, '').normalize('NFC');
+  const spare = [1, 2, 3, 4, 5].map(t => t === 5 ? base : numToMarks(base + t).normalize('NFC')).filter(v => !q.o.map(o => String(o).normalize('NFC')).includes(v) && !alt.includes(v));
+  const o = q.o.map((x, i) => i !== (q.c || 0) && alt.includes(String(x).normalize('NFC')) ? spare.shift() : x).filter(x => x !== undefined);
+  return { ...q, o };
+}
 function ziDetail(c) {
   const I = ziInfo(c), h = ZI_HINT[c], ws = ziWords(c, 99).slice(0, 6);
-  return `<div class="zi-dh"><button type="button" class="zi-db hzf" data-say="${esc(c)}" aria-label="Hear ${esc(c)}">${esc(c)}</button><div><div class="zi-dp">${colorPy(I.p)} ${sayBtn(c)}</div><div>${esc(I.m)}</div>${h ? `<div class="small muted">${esc(h)}</div>` : ''}</div></div>
+  return `<div class="zi-dh"><button type="button" class="zi-db hzf" data-say="${esc(c)}" aria-label="Hear ${esc(c)}">${esc(c)}</button><div><div class="zi-dp">${colorPy(I.p)} ${sayBtn(c)}</div><div>${esc(I.m)}</div>${polyHtml(c)}${h ? `<div class="small muted">${esc(h)}</div>` : ''}</div></div>
     ${ws.length ? `<div class="zi-dw">${ws.map(v => `<button type="button" class="zi-w" data-say="${esc(v.h)}"><span class="hzf">${esc(v.h)}</span> <span class="small">${colorPy(v.p)}</span> <span class="small muted">${esc(v.e)}</span></button>`).join('')}</div>` : ''}`;
 }
 // a thin bar: known (ink), getting there (grey), weak (red), not practised (line)
@@ -6929,10 +7276,10 @@ function ziBar(all) {
 // "My characters" is a page in the Words tab (it used to be a window over Learn).
 function openZiMine() {
   closeModal(); if (LN.phase === 'done') { LN.phase = 'path'; LN.lv = null; }
-  setFocus(false); if (location.hash !== '#mychars') location.hash = 'mychars'; else go();
+  setFocus(false); if (location.hash !== '#mychars') navTo('mychars'); else go();
 }
 function renderMyChars() {
-  const us = lUnits(), all = us.flatMap(u => ZI_UNIT[u] || []), known = all.filter(ziKnown).length, seen = all.some(c => ziLevel(c) >= 0);
+  const cu = lCurUnit(), us = lUnits(), all = us.flatMap(u => ZI_UNIT[u] || []), known = all.filter(ziKnown).length, seen = all.some(c => ziLevel(c) >= 0);
   main.innerHTML = `<div class="zi-box zi-page">
     ${pageHead('Characters', { cap: 'How well you know each one' })}
     <div class="zi-sum"><div><b class="bn">${known}</b> <span class="muted">of ${all.length} known well</span></div>${ziBar(all)}</div>
@@ -6942,7 +7289,9 @@ function renderMyChars() {
       <div class="zi-modes"><button type="button" class="btn primary" data-zistart="10"${seen ? '' : ' disabled'}>10<span class="mc-dk"> characters</span></button><button type="button" class="btn" data-zistart="20"${seen ? '' : ' disabled'}>20<span class="mc-dk"> characters</span></button><button type="button" class="btn" data-zistart="all"${seen ? '' : ' disabled'}>Until I get them all</button></div>
       <p class="small muted">“Until I get them all”: 10 characters, and each one comes back until you get it right twice in a row.</p></div>
     <div id="zi-detail" class="zi-detail" hidden></div>
-    ${us.map(u => `<h3 class="zi-uh">Unit ${u}</h3><div class="zi-mine">${(ZI_UNIT[u] || []).map(c => `<button type="button" class="zi-m hzf lv${ziBand(c)}" data-zipick="${esc(c)}">${esc(c)}</button>`).join('')}</div>`).join('')}</div>`;
+    ${us.map(u => { const cs = ZI_UNIT[u] || [], kn = cs.filter(ziKnown).length;
+      // only the unit you are on in Learn is open, so the page stays short; tap a unit to open it
+      return `<details class="zi-ud"${u === cu ? ' open' : ''}><summary class="zi-uh"><span>Unit ${u}</span><span class="muted small">${kn} of ${cs.length} known</span></summary><div class="zi-mine">${cs.map(c => `<button type="button" class="zi-m hzf lv${ziBand(c)}" data-zipick="${esc(c)}">${esc(c)}</button>`).join('')}</div></details>`; }).join('')}</div>`;
 }
 document.addEventListener('click', e => {
   const t = e.target.closest('button'); if (!t) return;
@@ -6957,7 +7306,9 @@ document.addEventListener('click', e => {
 
 /* ----- state ----- */
 const LN = { unit: null, phase: 'path', lv: null, ci: 0, queue: [], total: 0, doneN: 0, first: {}, sel: null, answered: false, tiles: [], m: null, writer: null, result: null };
-const lRec = () => LEVELS.find(lv => !(S.learn && S.learn[lv.id])) || null;
+// a level added later (isNew) that you have already gone past: it gets a "New" badge, but the next lesson stays where you are
+const lSkipped = lv => !!(lv && lv.isNew && !(S.learn || {})[lv.id] && LEVELS.slice(LEVELS.indexOf(lv) + 1).some(l => (S.learn || {})[l.id]));
+const lRec = () => LEVELS.find(lv => !(S.learn && S.learn[lv.id]) && !lSkipped(lv)) || null;
 const lNeedsAudio = q => q.t === 'tone' || q.t === 'listen';
 function renderLearn() {
   if (LN.phase === 'cards' && LN.lv) return lCards();
@@ -6984,7 +7335,7 @@ function streakHtml() {
   return `<button type="button" class="streak${st.doneToday ? ' done' : ''}" data-view="learn" title="Daily practice: ${st.streak} day${st.streak === 1 ? '' : 's'} in a row${st.doneToday ? '' : '. Not done yet today'}"><b data-cnt="streak">${st.streak}</b><span>day${st.streak === 1 ? '' : 's'}<em> in a row</em></span></button>`;
 }
 // one unit: which level is next, and the "Next lesson" card for it
-function lUnitNext(u) { const prog = S.learn || {}, lvs = LEVELS.filter(l => l.unit === u), next = lvs.find(l => !prog[l.id]) || null; return { lvs, next, h: next || lRec() || lvs[lvs.length - 1] }; }
+function lUnitNext(u) { const prog = S.learn || {}, lvs = LEVELS.filter(l => l.unit === u), next = lvs.find(l => !prog[l.id] && !lSkipped(l)) || null; return { lvs, next, h: next || lRec() || lvs[lvs.length - 1] }; }
 function lHeroInner(u) {
   const prog = S.learn || {}, { lvs, next, h } = lUnitNext(u), rec = lRec();
   const cap = next ? `${LEVELS.indexOf(h) ? 'Next lesson' : 'Start here'} · level ${lvs.indexOf(h) + 1} of ${lvs.length}` : rec ? `Unit ${u} complete · next lesson in Unit ${rec.unit}` : 'All levels done';
@@ -7007,10 +7358,11 @@ function lSlide(u, cur) {
     const row = Math.floor(k / 5), col = row % 2 ? 4 - k % 5 : k % 5;
     const pos = cute ? `grid-row:${row + 1};grid-column:${col + 1};` : '', ud = cute ? (col % 2 ? ' dn' : ' up') : '';
     const fr = LN.justDone === lv.id && st ? ' fresh' : '', nf = LN.justDone && cls === 'next' ? ' nfresh' : '';
-    return `<button type="button" class="tl ${cls}${lv.zi ? ' zi' : ''}${ud}${fr}${nf}" style="animation-delay:${k * 22}ms;${pos}" data-lopen="${lv.id}" aria-label="Level ${k + 1}: ${esc(lv.title)}${st ? `, done, ${stars} of 3 stars` : lv === h ? ', next up' : ''}">${cute && cls === 'next' ? `<span class="tl-pd" aria-hidden="true">${pandaSvg('yay', '', '', true)}</span>` : ''}<span class="hzf" aria-hidden="true">${esc(lv.icon)}${lv.zi ? '<span class="tl-zb">字</span>' : ''}<span class="tl-nc">${k + 1}</span></span><span class="tl-st" aria-hidden="true">${st ? st3(stars) : ''}</span><b><span class="tl-no">${k + 1}</span>${esc(lv.title)}</b><small>${st ? st3(stars) + 'Done' : lv === h ? 'Next up' : lv.zi ? 'Characters' : lv.checkpoint ? 'Checkpoint' : 'New'}</small><i class="tl-s" aria-hidden="true"><span class="tl-no">${k + 1}</span>${esc(lvShort(lv))}</i></button>`;
+    return `<button type="button" class="tl ${cls}${lv.zi ? ' zi' : ''}${ud}${fr}${nf}" style="animation-delay:${k * 22}ms;${pos}" data-lopen="${lv.id}" aria-label="Level ${k + 1}: ${esc(lv.title)}${st ? `, done, ${stars} of 3 stars` : lv === h ? ', next up' : ''}">${cute && cls === 'next' ? `<span class="tl-pd" aria-hidden="true">${pandaSvg('yay', '', '', true)}</span>` : ''}<span class="hzf" aria-hidden="true">${esc(lv.icon)}${lv.zi ? '<span class="tl-zb">字</span>' : ''}<span class="tl-nc">${k + 1}</span></span>${lSkipped(lv) ? '<span class="tl-new">New</span>' : ''}<span class="tl-st" aria-hidden="true">${st ? st3(stars) : ''}</span><b><span class="tl-no">${k + 1}</span>${esc(lv.title)}</b><small>${st ? st3(stars) + 'Done' : lv === h ? 'Next up' : lv.zi ? 'Characters' : lv.checkpoint ? 'Checkpoint' : 'New'}</small><i class="tl-s" aria-hidden="true"><span class="tl-no">${k + 1}</span>${esc(lvShort(lv))}</i></button>`;
   }).join('');
-  const cp = lvs.find(l => l.checkpoint), dn = lvs.filter(l => prog[l.id]).length;
-  const end = (cp && dn < lvs.length - 1 ? `<button type="button" class="link" data-lknow="${u}">Already know Unit ${u}? Take the checkpoint</button>` : '') + (dn === lvs.length ? `<button type="button" class="link" data-share="diploma" data-unit="${u}">Your Unit ${u} diploma</button>` : '')
+  const cp = lvs.find(l => l.checkpoint), dn = lvs.filter(l => prog[l.id] || lSkipped(l)).length;
+  const gs = gsumUnits().includes(u) ? `<button type="button" class="link" data-gsum="${u}">Unit ${u} grammar on one page</button>` : '';
+  const end = gs + (cp && dn < lvs.length - 1 ? `<button type="button" class="link" data-lknow="${u}">Already know Unit ${u}? Take the checkpoint</button>` : '') + (dn === lvs.length ? `<button type="button" class="link" data-share="diploma" data-unit="${u}">Your Unit ${u} diploma</button>` : '')
     + (nextU !== undefined ? `<button type="button" class="link" data-lunit="${nextU}">Unit ${nextU} →</button>` : '<span>More units are coming. <span class="hzf">敬请期待</span> jìng qǐng qīdài: stay tuned!</span>');
   return `<div class="lp-slide" data-u="${u}"${cur ? '' : ' inert'}><div class="lp-gh"><div class="cap">Unit ${u} · ${esc(LUNITS[u] || '')}</div><span class="lp-stars" title="Stars in this unit"><span aria-hidden="true">★</span> ${unitStars(u)}<span class="muted"> / ${lvs.length * 3}</span><span class="sr-only"> stars</span></span></div>
     <div class="grid"${cur ? ' id="lp-grid"' : ''}>${tiles}</div><p class="lp-end">${end}</p></div>`;
@@ -7218,11 +7570,25 @@ function lCards() {
 function lStart(id, made) {
   const lv = made || (id === 'zi-weak' ? ziWeakLevel(10) : LEVELS.find(x => x.id === id)); if (!lv) return;
   closeModal(); LN.justDone = null; LN.placement = null; LN.lv = lv; LN.ci = 0; LN.phase = 'cards'; setFocus(true);
-  if (view !== 'learn') { location.hash = 'learn'; return; }
+  if (view !== 'learn') { navTo('learn'); return; }
   renderLearn(); window.scrollTo({ top: 0 });
 }
 
 /* ----- quiz ----- */
+// Chinese inside an English question ("Fill in: 我家有三___狗。") is shown bigger: only the display changes, never the question itself
+function lHzRuns(el) {
+  if (!el) return;
+  const re = /[\u3400-\u9fff\u3000-\u303f\uff01-\uff1f＿_]*[\u3400-\u9fff][\u3400-\u9fff\u3000-\u303f\uff01-\uff1f＿_]*/g, nodes = [];
+  const w = document.createTreeWalker(el, NodeFilter.SHOW_TEXT);
+  for (let n = w.nextNode(); n; n = w.nextNode()) if (!n.parentElement.closest('.big-in, .hzf, .hz-run, button')) nodes.push(n);
+  nodes.forEach(n => {
+    const t = n.nodeValue; re.lastIndex = 0; if (!re.test(t)) return; re.lastIndex = 0;
+    const frag = document.createDocumentFragment(); let i = 0, m;
+    while ((m = re.exec(t))) { if (m.index > i) frag.appendChild(document.createTextNode(t.slice(i, m.index))); const sp = document.createElement('span'); sp.className = 'hz-run'; sp.textContent = m[0]; frag.appendChild(sp); i = m.index + m[0].length; }
+    if (i < t.length) frag.appendChild(document.createTextNode(t.slice(i)));
+    n.parentNode.replaceChild(frag, n);
+  });
+}
 function lBuildQuiz(lv) {
   const i = LEVELS.indexOf(lv), prev = LEVELS.slice(0, i).filter(x => !lv.checkpoint || x.unit === lv.unit).flatMap(x => x.quiz);
   let items;
@@ -7231,6 +7597,7 @@ function lBuildQuiz(lv) {
   else if (lv.checkpoint) { const nd = shuffle(prev.filter(q => q.t !== 'draw')).slice(0, 11), dr = shuffle(prev.filter(q => q.t === 'draw')).slice(0, 1); items = shuffle([...nd, ...dr]); }
   else items = [...lv.quiz, ...shuffle(prev.filter(q => q.t !== 'draw' && q.t !== 'match')).slice(0, 2).map(q => ({ ...q, review: true }))];
   if (noListenOn() || !canListen()) items = items.filter(q => !lNeedsAudio(q));
+  items = items.map(polyFix);
   const draws = items.filter(q => q.t === 'draw'), rest = shuffle(items.filter(q => q.t !== 'draw'));
   return [...rest, ...draws].map((q, k) => {
     const o = { ...q, uid: k };
@@ -7288,6 +7655,7 @@ function lQuiz() {
   main.innerHTML = `${lnTop(lSegs())}
     <div class="ln-body"><div class="ln-wrap" id="ln-q">${it.q}${it.a}</div></div>
     <div class="ln-foot" id="ln-foot"><div class="ln-foot-in"><div class="ln-act" id="ln-act">${left}${right}</div><div class="ln-fb" id="ln-fb" hidden></div></div></div>`;
+  lHzRuns($('#ln-q .ln-qt:not(.zh)'));
   if (lNeedsAudio(q)) setTimeout(() => { if (LN.queue[0] === q && !LN.answered) speak(q.say); }, 350);
   if (q.t === 'py') { const f = $('#ln-in'); if (f && window.matchMedia('(pointer: fine)').matches) f.focus(); }
   if (q.t === 'draw') lMountDraw(q);
@@ -7483,9 +7851,10 @@ function openAbout() {
   m.innerHTML = `<div class="modal-box help-box" role="dialog" aria-modal="true" aria-label="About this app">
     <button type="button" class="icon-btn modal-x" data-modalclose aria-label="Close">✕</button>
     <h1 class="view-title">About this app</h1>
-    <p><b>Panda Chinese</b> is a free study app for <i>Contemporary Chinese 1</i>. Version ${APP_VERSION} beta, 22 November 2026. <button type="button" class="link" data-notes>What’s new</button></p>
-    <h2>Privacy</h2><p>The app collects no data. Your progress and favourites stay in your own browser.</p>
-    <h2>Content</h2><p>The exercises in Book exercises and the vocabulary follow the textbook <i>Contemporary Chinese</i> (当代中文); all rights to the textbook belong to its authors and publisher. The Learn levels, the Test questions, the grammar explanations and the practice tests were written for this app with the help of AI (Claude by Anthropic). The Chinese voice recordings were made with Microsoft Azure text-to-speech.</p>
+    <p><b>Panda Chinese</b> is a free study app for <i>Contemporary Chinese 1</i>. Version ${APP_VERSION} beta, ${NOTES[0].date}. <button type="button" class="link" data-notes>What’s new</button></p>
+    <div class="ab-thanks"><span class="ab-hz" aria-hidden="true">谢谢</span><div><b>Special thanks to Zhang Xinyue</b><p>She recorded words for this app in her own voice, so you can hear the tones the way she says them in class. 谢谢老师！</p></div></div>
+    <h2>Privacy</h2><p>The app collects no data. Your progress stays in your own browser. If you sign in with Google to sync, it is also saved in your account (Google Firebase, in the EU).</p>
+    <h2>Content</h2><p>The exercises in Book exercises and the vocabulary follow the textbook <i>Contemporary Chinese</i> (当代中文); all rights to the textbook belong to its authors and publisher. The Learn levels, the Test questions, the grammar explanations and the practice tests were written for this app. Some single words are recorded by Zhang Xinyue; the other Chinese voice recordings were made with Microsoft Azure text-to-speech.</p>
     <h2>Credits</h2><p>Made by <b>Damjan Raunić</b> (draunic@gmail.com). Stroke animations: <b>Hanzi Writer</b> by David Chanin (MIT License). Stroke data: <b>hanzi-writer-data</b>, based on <b>Make Me a Hanzi</b> (Arphic Public License). Fonts: <b>Inter</b> and <b>Noto Serif SC</b> (SIL Open Font License). If the recordings can’t load, the app uses your device’s built-in voice.</p>
   </div>`;
   m.hidden = false; document.body.classList.add('modal-open'); $('.modal-x', m).focus();
@@ -7513,7 +7882,7 @@ function openWord(h) {
   m.innerHTML = `<div class="modal-box wm-modal" role="dialog" aria-modal="true" aria-label="${esc(h)}">
     <button type="button" class="icon-btn modal-x" data-modalclose aria-label="Close">✕</button>
     <div class="wm-head"><span class="wm-hz hzf">${esc(h)}</span>${sayBtn(h)}${favBtn(wordFav(v))}</div>
-    <div class="big-py">${colorPy(v.p)}</div><div class="mean">${esc(v.e)}</div>
+    <div class="big-py">${colorPy(v.p)}</div><div class="mean">${esc(v.e)}</div>${polyHtml(h)}
     ${wlWordHtml(h)}
     <div class="wm-boxes">${chars.map((c, i) => `<div class="w-box wm-box">${GRID_SVG}<div class="hw" id="wm${i}"></div></div>`).join('')}</div>
     ${typeof HanziWriter === 'undefined' ? '<p class="hw-missing">The stroke-order library couldn’t load. Check your connection.</p>' : ''}
@@ -7547,14 +7916,14 @@ document.addEventListener('click', e => {
   if (d.wordopen) return openWord(d.wordopen);
   if (d.modalclose !== undefined) return closeModal();
   if (d.wmreplay !== undefined) return wmPlay();
-  if (d.wmpractise) { const ch = d.wmpractise; closeModal(); W.sel = new Set(wGroups().map(g => g.id)); W.mode = 'trace'; W.screen = 'session'; W.i = Math.max(0, wList().indexOf(ch)); setFocus(true); if (location.hash === '#writing') renderWriting(); else location.hash = 'writing'; return; }
+  if (d.wmpractise) { const ch = d.wmpractise; closeModal(); W.sel = new Set(wGroups().map(g => g.id)); W.mode = 'trace'; W.screen = 'session'; W.i = Math.max(0, wList().indexOf(ch)); setFocus(true); if (location.hash === '#writing') renderWriting(); else navTo('writing'); return; }
   if (d.settings !== undefined) return openSettings();
   if (d.voicemore !== undefined) { const v = $('#voice-more'); v.hidden = !v.hidden; t.textContent = v.hidden ? 'Details' : 'Hide'; }
 });
 document.addEventListener('keydown', e => { if (e.key === 'Escape' && !$('#modal').hidden) closeModal(); });
 
 /* ================= navigation, course, version ================= */
-const APP_VERSION = '1.1.0';
+const APP_VERSION = '1.2.0';
 const pandaSm = () => pandaSvg('idle', 'tab-panda', '', true);
 // A Shaolin monk in a classic staff pose: bald head, robe with wide sleeves, sash, prayer beads, leg wraps.
 // Drawn as one silhouette; the details are cut out with a mask so it stays readable at any opacity.
@@ -7594,7 +7963,7 @@ function swTarget(dir) {
   const sec = secOf(view); if (!sec || sec.pages.length < 2) return null;
   const p = sec.pages[sec.pages.findIndex(x => x[0] === view) + dir]; if (!p) return null;
   const old = view;
-  return { show: () => { view = p[0]; VIEWS[view](); }, undo: () => { view = old; VIEWS[view](); }, commit: () => { SW.quiet = true; view = old; location.hash = p[0]; } };
+  return { show: () => { view = p[0]; VIEWS[view](); }, undo: () => { view = old; VIEWS[view](); }, commit: () => { SW.quiet = true; view = old; navTo(p[0]); } };
 }
 // after a unit swipe the "Next lesson" card changes: it fades in and grows or shrinks smoothly to its new height, so nothing below jumps
 function swSmooth(el, oh) {
@@ -7692,6 +8061,7 @@ function renderNav() {
 }
 /* ----- patch notes and welcome ----- */
 const NOTES = [
+  { v: '1.2.0', date: '1 December 2026', items: ['Some words are now spoken by a real teacher, Zhang Xinyue. Thank you, 老师!', 'New Unit 3 levels from the class materials.', 'Grammar on one page, with the usual mistakes.', 'Your last results in Practice test, Quick challenge and Mock exam.', 'Small fixes.'] },
   { v: '1.1.0', date: '23 November 2026', items: ['Sync your progress across devices: sign in with Google next to your name on Learn, or in Settings.', 'New Settings with search and My account.', 'Level numbers and stars on the Learn map.', 'Your own word lists, dictation on paper, and Favourites in Words.', 'See how well you know each word; your weakest words come back.', 'Small fixes.'] },
   { v: '1.0.0', date: '17 November 2026', items: ['New look: three styles (Classic, Bamboo green, Sweet pink), light or dark.', 'A new Learn page and tabs.', 'New units: family, maps and books, shopping.', 'My mistakes, search, diplomas and practice sheets.', 'Install the app on your phone. It works without internet.', 'Small fixes.'] },
   { v: '0.8.0', date: '16 November 2026', items: ['New game: Panda Run in the Games tab. Challenge your friends!', 'Daily practice with a streak on the Learn page.', 'Dark mode and sound effects.', 'New Words tab and quick settings.', 'Small fixes.'] },
@@ -7800,7 +8170,7 @@ function checkNotes() {
 let TUT_PENDING = false;
 const TUT = { on: false, i: 0, steps: [], el: null, ui: null, raf: 0, t0: 0, last: '', advancing: false };
 const tutMob = () => isPhone();
-function tutNav(v) { setFocus(false); if (v === 'learn') { LN.phase = 'path'; if (LN.unit !== null) { LN.unit = null; if (view === 'learn') lPath(); } } if (v === 'challenge' && QC.phase !== 'menu') QC.phase = 'menu'; if (location.hash !== '#' + v) location.hash = v; else if (view !== v) go(); }
+function tutNav(v) { setFocus(false); if (v === 'learn') { LN.phase = 'path'; if (LN.unit !== null) { LN.unit = null; if (view === 'learn') lPath(); } } if (v === 'challenge' && QC.phase !== 'menu') QC.phase = 'menu'; if (location.hash !== '#' + v) navTo(v); else if (view !== v) go(); }
 // the element that is on screen right now (the tabs exist twice: in the side column and in the tab bar)
 const vis = sel => $$(sel).find(e => e.getClientRects().length) || null;
 const tutTab = id => vis(`.tab[data-sec="${id}"]`);
@@ -8400,7 +8770,7 @@ document.addEventListener('change', e => {
 });
 document.addEventListener('click', e => {
   const t = e.target.closest('button'); if (!t) return; const d = t.dataset;
-  if (d.sec) { const s = SECTIONS.find(x => x.id === d.sec); const v = LASTPAGE[s.id] || s.pages[0][0]; setFocus(false); if (location.hash !== '#' + v) location.hash = v; else go(); return; }
+  if (d.sec) { const s = SECTIONS.find(x => x.id === d.sec); const v = LASTPAGE[s.id] || s.pages[0][0]; setFocus(false); if (location.hash !== '#' + v) navTo(v); else go(); return; }
   if (d.notes !== undefined) return openNotes(null, true);
   if (d.rate) { S.settings.rate = +d.rate; save(); $$('[data-rate]').forEach(b => b.setAttribute('aria-pressed', String(b === t))); speak('你好！很高兴认识你。'); return; }
   if (d.voicetest !== undefined) return speak('你好！很高兴认识你。');
@@ -8430,7 +8800,7 @@ function misStart() {
   const lv = { id: 'mistakes', virtual: true, mis: true, unit: u, icon: '错', title: 'My mistakes', zi: null, cards: [], quiz: [], items };
   closeModal(); LN.lv = lv; LN.ci = 0; setFocus(true);
   lStartQuiz();
-  if (view !== 'learn') location.hash = 'learn';
+  if (view !== 'learn') navTo('learn');
   window.scrollTo({ top: 0 });
 }
 function renderMistakes() {
@@ -8496,10 +8866,10 @@ function srRender(raw) {
 document.addEventListener('click', e => {
   const t = e.target.closest('[data-srgram],[data-srlv]'); if (!t) return;
   closeModal();
-  if (t.dataset.srgram) { G.id = t.dataset.srgram; setFocus(true); if (view !== 'grammar') location.hash = 'grammar'; else renderGrammar(); return; }
+  if (t.dataset.srgram) { G.id = t.dataset.srgram; setFocus(true); if (view !== 'grammar') navTo('grammar'); else renderGrammar(); return; }
   const lv = LEVELS.find(l => l.id === t.dataset.srlv); if (!lv) return;
   LN.unit = lv.unit; LN.phase = 'path'; setFocus(false);
-  if (view !== 'learn') { location.hash = 'learn'; setTimeout(() => lOpen(lv.id), 120); } else { lPath(); lOpen(lv.id); }
+  if (view !== 'learn') { navTo('learn'); setTimeout(() => lOpen(lv.id), 120); } else { lPath(); lOpen(lv.id); }
 });
 document.addEventListener('keydown', e => {
   const a = document.activeElement, typing = a && (a.tagName === 'INPUT' || a.tagName === 'TEXTAREA' || a.isContentEditable);
@@ -8585,7 +8955,7 @@ window.addEventListener('hashchange', go);
 document.addEventListener('click', e => {
   const t = e.target.closest('button, [data-c]'); if (!t) return;
   const d = t.dataset;
-  if (d.view) { setFocus(false); if (location.hash !== '#' + d.view) location.hash = d.view; else go(); return; }
+  if (d.view) { setFocus(false); if (location.hash !== '#' + d.view) navTo(d.view); else go(); return; }
   // characters
   if (d.cmode) { C.mode = d.cmode; return renderChars(); }
   if (d.cstart) { C.mode = d.cstart; C.screen = 'session'; setFocus(true); return renderChars(); }
@@ -8718,7 +9088,7 @@ function runFromZi(q, k, c) {
   return { key: k + c, kind: k, zi: c, q: text, say: k === 'listen' ? c : null, alt: k === 'listen' ? `Which character is read <b>${esc(ziInfo(c).p)}</b>?` : '', o: ord.map(i => opts[i]), ci: ord.indexOf(0), hear: k === 'listen' ? c : (q.x ? q.x.split(' ')[0] : c) };
 }
 function runLevelQs(maxU, listen) {
-  return LEVELS.filter(l => !l.zi && l.unit <= maxU).flatMap(l => (l.quiz || []).map((it, i) => ({ id: l.id, i, it })))
+  return LEVELS.filter(l => !l.zi && !l.noRun && l.unit <= maxU).flatMap(l => (l.quiz || []).map((it, i) => ({ id: l.id, i, it })))
     .filter(({ it }) => ((it.t === 'mc' && it.q) || (listen && it.t === 'listen' && it.say)) && it.c === 0 && it.o && it.o.length >= 3 && it.o.slice(0, 3).every(runFit) && new Set(it.o.slice(0, 3)).size === 3);
 }
 function runFromLevel(L) {
@@ -9332,7 +9702,7 @@ function dailyStart() {
   const lv = { id: 'daily', virtual: true, daily: true, unit: u, icon: '🔥', title: 'Daily practice', zi: null, cards: [], quiz: [], items };
   closeModal(); LN.lv = lv; LN.ci = 0; setFocus(true);
   lStartQuiz();
-  if (view !== 'learn') location.hash = 'learn';
+  if (view !== 'learn') navTo('learn');
   window.scrollTo({ top: 0 });
 }
 function dailyWeekHtml(st) {
@@ -9401,7 +9771,7 @@ document.addEventListener('click', e => {
   const h = e.target.closest('[data-qs]');
   if (h) { openQuick(); return; }
   const r = e.target.closest('[data-railrun]');
-  if (r) { GM.screen = 'setup'; GM.run = null; if (location.hash !== '#games') location.hash = 'games'; else renderGames(); }
+  if (r) { GM.screen = 'setup'; GM.run = null; if (location.hash !== '#games') navTo('games'); else renderGames(); }
 });
 
 /* ----- installable app (PWA): sw.js keeps the app and the voice on the device ----- */
@@ -9872,6 +10242,8 @@ const SY_RULES = {
   lmiss: (b, l, r, lN) => syMap(b, l, r, (bb, x, y) => syPick(bb, x, y, lN), true),
   how: (b, l, r) => ({ ...(r || {}), ...(l || {}) }),
   msgSeen: (b, l, r) => syUnion(l, r),
+  // your last results (1.2.0): every result from both copies once (by time), newest first, at most 30 of each kind
+  res: (b, l, r) => { const o = {}; new Set([...Object.keys(l || {}), ...Object.keys(r || {})]).forEach(k => { const m = new Map(); [...((l || {})[k] || []), ...((r || {})[k] || [])].forEach(x => { if (x && x.t) m.set(x.t, x); }); o[k] = [...m.values()].sort((x, y) => y.t - x.t).slice(0, 30); }); return o; },
   since: (b, l, r) => { const a = [l, r].filter(x => +x > 0).map(Number); return a.length ? Math.min(...a) : l; },
   settings: (b, l, r, lN) => syMap(b, l, r, (bb, x, y) => syPick(bb, x, y, lN)),
   daily: (b, l, r) => { l = l || {}; r = r || {}; b = b || {}; return { ...r, ...l, days: [...new Set([...(l.days || []), ...(r.days || [])])].sort().slice(-120), best: syMax(l.best, r.best), total: syCnt(b.total, l.total, r.total) }; },
@@ -10283,7 +10655,7 @@ function wWeakStart(n, again) {
   const lv = { id: 'w-weak', virtual: true, wweak: true, wpick: pick, unit: Math.max(0, ...pick.map(v => v.unit || 0)), icon: '词', title: 'Your weakest words', zi: null, cards: [], quiz: [], items: shuffle(items) };
   closeModal(); LN.lv = lv; LN.ci = 0; setFocus(true);
   lStartQuiz();
-  if (view !== 'learn') location.hash = 'learn';
+  if (view !== 'learn') navTo('learn');
   window.scrollTo({ top: 0 });
 }
 document.addEventListener('click', e => {
@@ -10380,7 +10752,7 @@ document.addEventListener('click', e => {
   const d = t.dataset;
   if (d.wllists !== undefined || d.wlopen !== undefined) return openLists();
   if (d.wloff !== undefined) { wlUse(null); return view === 'writing' ? renderWriting() : renderChars(); }
-  if (d.wluse !== undefined) { wlUse(d.wluse); closeModal(); if (view === 'writing') renderWriting(); else if (view === 'characters') renderChars(); else location.hash = 'characters'; return; }
+  if (d.wluse !== undefined) { wlUse(d.wluse); closeModal(); if (view === 'writing') renderWriting(); else if (view === 'characters') renderChars(); else navTo('characters'); return; }
   if (d.wledit !== undefined) return openListEdit(d.wledit || null);
   if (d.wlprint !== undefined) { PR.u = 'L:' + d.wlprint; return openPrint(); }
   if (d.wlpaste !== undefined) {
@@ -10533,7 +10905,7 @@ try { matchMedia('(prefers-color-scheme: dark)').addEventListener('change', () =
 // It closes a window, leaves a lesson or an exercise, or goes back a page. On Learn, phones first show "Press back again to exit".
 // How: the first entry of this visit is "root" (#learn) and above it "home" (#learn); every open window or exercise adds a step ({ov: n}).
 // Every step carries the id of this visit (lid), so steps left over from an earlier visit (after a reload) are passed over.
-const NB = { lid: Math.random().toString(36).slice(2, 10), skip: 0, exiting: false, armT: 0 };
+const NB = { lid: Math.random().toString(36).slice(2, 10), skip: 0, exiting: false, armT: 0, learnRep: false, after: null };
 const nbMine = st => !!(st && st.lid === NB.lid);
 // a sub-page inside a tab (Games → Panda Run setup, a challenge, the result) is a step too: back returns to the tab's start page
 const NB_BACK = '[data-cmenu], [data-back-book], [data-back-gram], [data-wmenu], [data-favback], [data-t="quit"], [data-mkact="quit"], [data-qc="end"], [data-qc="menu"], [data-gm="menu"]';
@@ -10541,6 +10913,19 @@ const nbSub = () => !document.body.classList.contains('lesson') && !!main.queryS
 // a page of Settings (Learning, Voice…) is one more step: back returns to Settings
 const nbLayers = () => { const b = document.body.classList; return (b.contains('lesson') || b.contains('sess') || nbSub() ? 1 : 0) + ((!$('#modal').hidden || !$('#msg-panel').hidden) ? 1 : 0) + (!$('#modal').hidden && $('#modal .st-sub') ? 1 : 0); };
 const nbLevel = () => (nbMine(history.state) && history.state.ov) || 0;
+// Changing page. From Learn it is a new step (back returns to Learn); between pages the step is replaced,
+// so back never walks through the tabs: from any page it goes to Learn, and from Learn it leaves.
+// An open sub-page or exercise step is taken off first.
+function navTo(v) {
+  if (location.hash === '#' + v) { if (view !== v) go(); return; }
+  const doIt = () => {
+    if (view === 'learn' && !NB.learnRep) { NB.learnRep = false; location.hash = v; return; }
+    NB.learnRep = v === 'learn';
+    location.replace('#' + v);
+  };
+  const lvl = nbLevel();
+  if (lvl > 0 && !TUT.on) { clearTimeout(nbT); NB.skip++; NB.after = doIt; history.go(-lvl); } else doIt();
+}
 function nbPush(from, to) { for (let k = from + 1; k <= to; k++) history.pushState({ lid: NB.lid, ov: k }, ''); }
 let nbT = 0;
 function nbSync() {
@@ -10560,8 +10945,10 @@ function nbSessExit() {
 window.addEventListener('popstate', e => {
   const st = e.state;
   if (NB.exiting) { history.back(); return; }
-  if (NB.skip) { NB.skip--; return; }
+  if (NB.skip) { NB.skip--; if (!NB.skip && NB.after) { const f = NB.after; NB.after = null; f(); } return; }
   if (!st) return;   // a page change (#hash): go() draws the page
+  // back from Learn reached by a replaced step: the "home" step below is Learn too, so go one more
+  if (st.home && NB.learnRep && nbMine(st)) { NB.learnRep = false; history.back(); return; }
   if (!nbMine(st)) { NB.exiting = true; setTimeout(() => { NB.exiting = false; }, 1500); history.back(); return; }   // a step from an earlier visit: we are leaving
   if (TUT.on) { NB.skip++; history.go(1); return; }
   const lvl = st.ov || 0;
